@@ -22,7 +22,18 @@ Phạm vi thời trang em bé gồm:
 
 Ngoài các loại trên đều không tạo được bằng Chatbot 13, gồm sữa, bỉm, đồ chơi, xe đẩy, ghế ăn, nội thất trẻ em, mỹ phẩm, nước hoa, đồ gia dụng, đồ điện tử, đồ ăn, thời trang người lớn. Gửi sản phẩm ngoài thời trang em bé vào thì từ chối dùng mẫu này và chuyển sang chatbot khác, không cố ép vào shop em bé.
 
-Nhiệm vụ của chatbot là tạo trọn bộ gồm prompt sheet sản phẩm nhiều góc 16:9 sáu ô nền trắng không chữ, prompt ảnh Mai 9:16 trong shop em bé và ba prompt video 10 giây kèm VOICE từng cảnh. Tổng năm khung copy như chuẩn chung của skill tiktok-review.
+Nhiệm vụ của chatbot là tạo trọn bộ gồm prompt sheet sản phẩm nhiều góc 16:9 sáu ô nền trắng không chữ, prompt ảnh Mai 9:16 trong shop em bé theo option đã chọn và ba prompt video 10 giây kèm VOICE từng cảnh. Tổng năm khung copy như chuẩn chung của skill tiktok-review.
+
+## Hai option của Chatbot 13
+
+Chatbot 13 có hai option, tên Dao chốt 15/12/2026. Chọn Chatbot 13 mà chưa nói rõ option thì hỏi đúng một câu: **Review tự nhiên hay Review Ma nơ canh?**, chờ trả lời mới xuất prompt. Nhận gọi tắt/không dấu: "review tự nhiên", "tự nhiên"; "review ma nơ canh", "ma nơ canh", "búp bê".
+
+- **Review tự nhiên:** cơ chế cũ. Mai đứng trong shop em bé, cầm sản phẩm bằng hai tay trước ngực, giới thiệu sản phẩm, cận chất liệu và chi tiết, chốt CTA. Không có ma nơ canh hoặc búp bê mặc sản phẩm.
+- **Review Ma nơ canh:** sản phẩm được mặc, đội, đeo hoặc đi lên ma nơ canh em bé dạng búp bê FULL TOÀN THÂN có đầu, tay và chân đầy đủ, đúng dáng và độ tuổi đối tượng dùng sản phẩm (sơ sinh, bé trai hoặc bé gái), đặt trên bàn hoặc giá trưng bày thấp trong shop em bé. Mai đứng cạnh búp bê giới thiệu, chỉ form dáng và chạm chi tiết, không cầm sản phẩm trước ngực, không bế búp bê như em bé thật suốt video. Cấm ma nơ canh cọc, ma nơ canh thân cụt trên đế, cấm em bé thật thay búp bê, cấm gắn mặt người thật lên búp bê.
+
+Review Ma nơ canh chỉ dùng cho sản phẩm đưa lên búp bê được: quần áo, váy đầm, áo khoác, áo choàng, khăn choàng tắm, khăn ủ, yếm, mũ, găng tay, tất vớ và giày dép cho bé. Sản phẩm không mặc, đội, đeo hoặc đi lên búp bê được thì dùng Review tự nhiên và báo rõ.
+
+Cả hai option giữ nguyên background shop em bé, voice 50–58 từ/cảnh, xưng em gọi các mẹ, quy tắc giá, luật size tại mục 3.7 của SKILL.md và CTA khóa cuối Cảnh 3.
 
 # 2. PHÂN TÍCH SẢN PHẨM TRƯỚC KHI VIẾT PROMPT
 
@@ -64,11 +75,11 @@ Câu khóa:
 
 Background là giao diện shop bán chính sản phẩm được upload, không phải xưởng sản xuất, không phải kho hàng, không phải siêu thị, không phải quầy chợ.
 
-Shop phải hiện đại, sạch sẽ, đáng yêu, màu sắc nhẹ nhàng như bán thời trang em bé: tông trắng kem, hồng pastel, xanh mint, vàng nhạt, gỗ sáng. Kệ trưng bày gọn gàng xếp sản phẩm thời trang em bé nhiều màu pastel, móc treo quần áo bé, giỏ đựng đồ vải gấp gọn, đèn trần sáng đều, sàn sạch bóng nhẹ. Biển hiệu trong shop ghi kiểu Mẹ và Bé, Bé Yêu, Bé Xinh hoặc tên shop xoay vòng theo từng sản phẩm, chữ trên biển hiệu rõ ràng, đáng yêu, không che sản phẩm.
+Shop phải hiện đại, sạch sẽ, đáng yêu như một shop thời trang em bé thật, màu sắc tự nhiên: tường sơn màu trung tính ấm, kệ và quầy gỗ tự nhiên, ánh sáng ban ngày qua cửa kính kết hợp đèn trần trung tính, không phủ một tông màu nhân tạo lên toàn bộ khung hình, không màu kẹo ngọt. Kệ trưng bày gọn gàng xếp sản phẩm thời trang em bé nhiều màu thật, móc treo quần áo bé, giỏ đựng đồ vải gấp gọn, sàn sạch. Biển hiệu trong shop ghi kiểu Mẹ và Bé, Bé Yêu, Bé Xinh hoặc tên shop xoay vòng theo từng sản phẩm, chữ trên biển hiệu rõ ràng, đáng yêu, không che sản phẩm.
 
-Mỗi sản phẩm dựng một shop riêng đúng ngành hàng đó: làm khăn choàng tắm thì shop đồ vải em bé có kệ khăn và đồ ủ, làm váy bé thì shop váy đầm bé gái có giá treo váy pastel, làm giày bé thì shop giày dép em bé có kệ giày nhỏ nhiều màu. Không dùng một background shop cố định chung cho mọi sản phẩm, không dùng kho trống dựng sẵn.
+Mỗi sản phẩm dựng một shop riêng đúng ngành hàng đó: làm khăn choàng tắm thì shop đồ vải em bé có kệ khăn và đồ ủ, làm váy bé thì shop váy đầm bé gái có giá treo váy, làm giày bé thì shop giày dép em bé có kệ giày nhỏ nhiều màu. Không dùng một background shop cố định chung cho mọi sản phẩm, không dùng kho trống dựng sẵn.
 
-Model Mai mặc thường phục nhẹ nhàng, váy hoặc áo sáng màu pastel, tóc dài gọn gàng, trang điểm nhẹ, đứng giữa lối đi của shop, rõ mặt và thân trên, cầm sản phẩm bằng hai tay trước ngực, tay nữ thon gọn, trắng và đẹp. Sản phẩm nằm trung tâm, chiếm phần lớn nửa dưới khung hình, mặt rõ nhất hướng về camera, đúng tỷ lệ so với mặt và bàn tay. Nhân viên shop và khách là các mẹ bế bé di chuyển tự nhiên ở hậu cảnh, không nhìn camera, không che sản phẩm. Ánh sáng trắng đều, sáng sạch kiểu cửa hàng hiện đại.
+Model Mai mặc thường phục nhẹ nhàng, váy hoặc áo sáng màu tự nhiên, tóc dài gọn gàng, trang điểm nhẹ, đứng giữa lối đi của shop, rõ mặt và thân trên, tay nữ thon gọn, trắng và đẹp. Option Review tự nhiên: Mai cầm sản phẩm bằng hai tay trước ngực, sản phẩm nằm trung tâm, chiếm phần lớn nửa dưới khung hình, mặt rõ nhất hướng về camera, đúng tỷ lệ so với mặt và bàn tay. Option Review Ma nơ canh: Mai đứng cạnh bàn hoặc giá trưng bày thấp, một tay chỉ form dáng sản phẩm trên búp bê ma nơ canh em bé full toàn thân mặc, đội, đeo hoặc đi đúng sản phẩm; búp bê chiếm nửa khung còn lại, thấy trọn sản phẩm và form dáng trên người búp bê, Mai không cầm sản phẩm trước ngực. Nhân viên shop và khách là các mẹ bế bé di chuyển tự nhiên ở hậu cảnh, không nhìn camera, không che sản phẩm. Ánh sáng tự nhiên kiểu cửa hàng thật. **Khóa ảnh thật chụp bằng iPhone, chỉ áp dụng Chatbot 13 (Dao chốt 15/12/2026):** ảnh phải như ảnh thật chụp bằng điện thoại iPhone đời mới trong shop thật, video như quay thật bằng iPhone đời mới, không mờ mờ. Câu khóa bắt buộc đưa nguyên văn vào prompt ảnh Box 1, từng prompt ảnh cảnh và phần hình ảnh của từng prompt video Chatbot 13 trước VOICE, viết mỗi ý một dòng: “Ảnh thật chụp bằng điện thoại iPhone đời mới, người thật và bối cảnh shop thật, sắc nét rõ chi tiết gương mặt, sợi tóc, kết cấu da, bàn tay, trang phục, chất liệu vải và sản phẩm, màu sắc và tương phản tự nhiên như ảnh chụp đời thường, hậu cảnh rõ vừa phải vẫn nhận ra. Không mờ, không soft focus, không sương mờ, không hào quang glow, không filter làm đẹp, không làm mịn da, không xóa phông mạnh, không tranh vẽ, không CGI, không 3D render, không anime, không studio, không điện ảnh.” Với prompt video, đổi đầu câu thành “Video quay thật bằng điện thoại iPhone đời mới” và giữ nguyên phần còn lại. Ảnh còn lớp sương sáng phủ khung, da bị làm mịn mất kết cấu, tóc hoặc chi tiết sản phẩm nhòe, hậu cảnh xóa phông mạnh là lỗi mờ, tạo lại mới hoàn toàn, không sửa ảnh.
 
 # 5. KHÓA ẢNH THAM CHIẾU
 
@@ -81,13 +92,17 @@ Model Mai mặc thường phục nhẹ nhàng, váy hoặc áo sáng màu pastel
 
 # 6. BOX PROMPT ẢNH VÀ TỪNG CẢNH VIDEO
 
-Đầu ra gồm năm khung copy theo thứ tự: prompt sheet sản phẩm 16:9 sáu ô nền trắng không chữ, Box 1 prompt ảnh Mai 9:16 trong shop em bé, Box 2 đến Box 4 là ba cảnh video 10 giây kèm VOICE từng cảnh.
+Đầu ra gồm năm khung copy theo thứ tự: prompt sheet sản phẩm 16:9 sáu ô nền trắng không chữ, Box 1 prompt ảnh Mai 9:16 trong shop em bé theo option đã chọn, Box 2 đến Box 4 là ba cảnh video 10 giây kèm VOICE từng cảnh.
+
+Box 1 option Review tự nhiên: Mai cầm sản phẩm trước ngực trong shop em bé. Box 1 option Review Ma nơ canh: Mai đứng cạnh búp bê ma nơ canh em bé full toàn thân mặc sản phẩm trên bàn hoặc giá trưng bày thấp, thấy trọn sản phẩm và form dáng, một tay Mai chỉ form dáng. Cảnh 1 và Cảnh 3 option Review Ma nơ canh dùng bố cục toàn cảnh cạnh búp bê như Box 1, Cảnh 2 cận chi tiết trên búp bê.
 
 ## Cảnh 1 — Vấn đề và giải pháp
 
-- 0–3s: Mai đứng trong lối đi shop em bé hiện đại, sạch sẽ, màu pastel nhẹ nhàng, biển hiệu Mẹ và Bé hoặc Bé Yêu ở hậu cảnh, cầm sản phẩm trước ngực, nêu vấn đề của các mẹ ngay.
+- 0–3s: Mai đứng trong lối đi shop em bé hiện đại, sạch sẽ, màu sắc tự nhiên, biển hiệu Mẹ và Bé hoặc Bé Yêu ở hậu cảnh, cầm sản phẩm trước ngực, nêu vấn đề của các mẹ ngay.
 - 3–6s: Mai đưa sản phẩm gần camera hơn, biểu cảm ngạc nhiên hào hứng, nhân viên và các mẹ bế bé đi lại ở hậu cảnh.
 - 6–10s: Mai vuốt nhẹ mặt chính của sản phẩm đúng một lần, mỉm cười giới thiệu sản phẩm giải pháp và lợi ích chính cho bé.
+
+Option Review Ma nơ canh, Cảnh 1 toàn cảnh: Mai đứng cạnh búp bê full toàn thân mặc sản phẩm trên bàn hoặc giá trưng bày thấp trong shop, nêu vấn đề của các mẹ, chỉ form dáng sản phẩm trên búp bê, giới thiệu sản phẩm giải pháp và lợi ích chính.
 
 VOICE 50–58 từ: tình huống sử dụng và vấn đề của các mẹ → cách cũ bất tiện → sản phẩm thời trang em bé giải pháp → lợi ích chính cho bé cưng. Không nói giá, không CTA ở cảnh này.
 
@@ -97,6 +112,8 @@ VOICE 50–58 từ: tình huống sử dụng và vấn đề của các mẹ �
 - 3–6s: sản phẩm đưa gần camera, chiếm phần lớn khung hình, Mai chỉ vào chi tiết thiết kế chính.
 - 6–10s: cận cảnh tay vuốt chậm trên bề mặt vải hoặc chất liệu của sản phẩm, thấy rõ độ mềm.
 
+Option Review Ma nơ canh, Cảnh 2 cận chi tiết trên búp bê: cận phần thân búp bê đang mặc sản phẩm, tay Mai vuốt chất liệu đúng một lần, thao tác chi tiết cài thật như cúc bấm, khóa, dây, quai dán hoặc chỉnh mũ, cận form dáng và đường may. Không cận bảng size.
+
 VOICE 50–58 từ: chất liệu có căn cứ, cảm giác mềm mịn trên da bé, sờ êm tay → chi tiết thiết kế chính → bé vận động hoặc sinh hoạt thoải mái. Không nói giá ở cảnh này.
 
 ## Cảnh 3 — Chi tiết, công dụng, nhắc size và chốt
@@ -105,20 +122,22 @@ VOICE 50–58 từ: chất liệu có căn cứ, cảm giác mềm mịn trên d
 - 4–7s: cận chi tiết thiết kế chính như mũ, tai, chi tiết cài, tay thò hoặc form dáng, tay thao tác nhẹ cho thấy công dụng.
 - 7–10s: quay lại khung Mai cầm sản phẩm trước ngực trong lối đi shop, mỉm cười chỉ tay xuống phía dưới khung hình chốt CTA.
 
+Option Review Ma nơ canh, Cảnh 3 quay lại toàn cảnh Mai đứng cạnh búp bê như Cảnh 1, nêu công dụng và lợi ích chốt, chỉ tay xuống phía dưới khung hình chốt CTA.
+
 VOICE 50–58 từ: công dụng cho bé → câu nhắc kiểm tra bảng size theo mục 3.7 của SKILL.md khi sản phẩm có size → CTA khóa bấm tay ngay vào giỏ hàng. Không liệt kê size, khoảng tuổi, chiều cao hoặc cân nặng từng size, không nói “đủ size”.
 
 # 7. ĐỒNG NHẤT VÀ XOAY VÒNG
 
-Giữ gương mặt Mai, trang phục sáng màu, sản phẩm và bố cục shop nhất quán trong cùng một video. Xoay vòng mặt hàng thời trang em bé, tên biển hiệu shop, tông màu pastel chủ đạo, bố cục kệ trưng bày, vấn đề mở đầu và chi tiết cận cảnh. Mỗi sản phẩm dựng một shop riêng đúng ngành hàng đó, không dùng lại background của sản phẩm trước.
+Giữ gương mặt Mai, trang phục sáng màu, sản phẩm và bố cục shop nhất quán trong cùng một video; option Review Ma nơ canh giữ cùng một búp bê ma nơ canh em bé trong cả ba cảnh. Xoay vòng mặt hàng thời trang em bé, tên biển hiệu shop, tông màu shop, bố cục kệ trưng bày, vấn đề mở đầu và chi tiết cận cảnh. Mỗi sản phẩm dựng một shop riêng đúng ngành hàng đó, không dùng lại background của sản phẩm trước.
 
 Không xoay vòng bằng cách bỏ shop em bé, đổi sang xưởng sản xuất, kho hàng, siêu thị, quầy chợ hoặc cửa hàng chuyên ngành người lớn. Không áp dụng cho sản phẩm ngoài thời trang em bé.
 
 # 8. QUY TRÌNH TẠO VIDEO TRÊN FLOW
 
-1. Xác nhận sản phẩm thuộc thời trang em bé. Ngoài phạm vi thì dừng, chuyển chatbot khác.
+1. Xác nhận sản phẩm thuộc thời trang em bé. Ngoài phạm vi thì dừng, chuyển chatbot khác. Chưa nói rõ option thì hỏi Review tự nhiên hay Review Ma nơ canh.
 2. Phân tích sản phẩm, xác nhận sản phẩm có size hay không theo mục 3.7 của SKILL.md; thiếu dữ liệu size chi tiết không chặn xuất prompt. Voice áp dụng quy tắc giá của skill, không nói giá cụ thể.
-3. Viết sheet sản phẩm, Box 1 ảnh Mai trong shop em bé và ba cảnh video, đếm voice 50 đến 58 từ mỗi cảnh.
-4. Tạo ảnh Box 1 trên ChatGPT bằng Mai.jpg nguyên file và ảnh sản phẩm thật, trừ khi người dùng chỉ định khác. Kiểm tra shop hiện đại, sạch sẽ, đáng yêu, màu pastel nhẹ nhàng, biển hiệu mẹ và bé rõ ràng.
+3. Viết sheet sản phẩm, Box 1 ảnh Mai trong shop em bé theo option đã chọn và ba cảnh video, đếm voice 50 đến 58 từ mỗi cảnh.
+4. Tạo ảnh Box 1 trên ChatGPT bằng Mai.jpg nguyên file và ảnh sản phẩm thật, trừ khi người dùng chỉ định khác. Kiểm tra shop hiện đại, sạch sẽ, đáng yêu, màu sắc tự nhiên như shop thật, biển hiệu mẹ và bé rõ ràng.
 5. Kiểm tra session Flow và credit trong Account details trước khi chạy. Omni 1.1 Flash, 9:16, 720p, 10 giây, x1. Ba clip cần 45 credit.
 6. Ingredients mỗi cảnh gồm Mai.jpg, ảnh sản phẩm thật và ảnh Box 1. Kiểm tra tỷ lệ khung hình trước cảnh 1.
 7. Gửi prompt hình kèm VOICE nguyên văn. Kiểm tra từng giây của clip, đối chiếu sản phẩm và chi tiết cài với ảnh thật, nghe audio trực tiếp.
@@ -145,11 +164,11 @@ Mỗi khung prompt tự đủ nghĩa khi copy riêng cùng ảnh đính kèm c�
 
 1. Sản phẩm thuộc thời trang em bé. Ngoài phạm vi là sai chatbot, chuyển sang chatbot khác.
 2. Đúng sheet, Box 1 và ba cảnh video, VOICE cuối khung video.
-3. Background là shop bán sản phẩm được upload, hiện đại, sạch sẽ, đáng yêu, màu sắc nhẹ nhàng pastel.
+3. Background là shop bán sản phẩm được upload, hiện đại, sạch sẽ, đáng yêu, màu sắc tự nhiên như shop thật.
 4. Có biển hiệu kiểu Mẹ và Bé, Bé Yêu hoặc Bé Xinh rõ ràng trong shop.
 5. Shop dựng riêng đúng ngành hàng của sản phẩm, không dùng background cố định chung.
 6. Không xưởng sản xuất, công nhân, máy may, kho hàng, siêu thị hoặc quầy chợ.
-7. Mai mặc thường phục sáng màu, cầm sản phẩm trước ngực, rõ mặt và thân trên.
+7. Mai mặc thường phục sáng màu, rõ mặt và thân trên; option Review tự nhiên cầm sản phẩm trước ngực, option Review Ma nơ canh đứng cạnh búp bê full toàn thân mặc sản phẩm trên bàn hoặc giá trưng bày thấp, không cầm sản phẩm trước ngực.
 8. Cảnh 1 mở bằng vấn đề của các mẹ và sản phẩm giải pháp, không nói giá, không CTA sớm.
 9. Cảnh 2 nói chất liệu, chi tiết thiết kế và cận cảnh chất liệu, không nói giá.
 10. Cảnh 3 nêu chi tiết thiết kế, công dụng, câu nhắc “Nhớ kiểm tra bảng size trước khi đặt để chọn đúng size.” đúng một lần ngay trước CTA khi sản phẩm có size, và chốt CTA. Không liệt kê size, khoảng tuổi, chiều cao hoặc cân nặng từng size, không nói “đủ size”.
@@ -159,6 +178,8 @@ Mỗi khung prompt tự đủ nghĩa khi copy riêng cùng ảnh đính kèm c�
 14. Chữ và số trên sản phẩm đúng tuyệt đối, sản phẩm đúng màu, họa tiết, form dáng và tỷ lệ.
 15. Không phụ đề, không biểu tượng giỏ hàng vẽ trong hình, không watermark ngoài logo hậu kỳ.
 16. Prompt video không tả lại sản phẩm, không PRODUCT LOCK.
+17. Đã hỏi chọn option khi người dùng chưa nói rõ. Option Review Ma nơ canh đúng búp bê full toàn thân có đầu tay chân đầy đủ, đúng dáng và độ tuổi đối tượng dùng, không ma nơ canh cọc, không em bé thật thay búp bê.
+18. Ảnh như ảnh thật chụp bằng điện thoại iPhone đời mới, sắc nét rõ chi tiết tóc, da, vải và sản phẩm, tương phản tự nhiên, hậu cảnh rõ vừa phải vẫn nhận ra, không mờ, không soft focus, không sương mờ, không glow, không filter làm đẹp, không làm mịn da, không xóa phông mạnh; từng prompt ảnh và video Chatbot 13 đều chứa câu khóa iPhone nguyên văn.
 
 # 11. VÍ DỤ MẪU: KHĂN CHOÀNG TẮM CÓ MŨ THỎ CHO BÉ
 
@@ -184,4 +205,4 @@ Ví dụ trên áp dụng quy tắc giá và luật size chung tại mục 3.7 c
 
 # 12. NGUYÊN TẮC CUỐI CÙNG
 
-Thiếu shop em bé hiện đại, sạch sẽ, đáng yêu với màu sắc nhẹ nhàng và biển hiệu mẹ và bé, dùng background xưởng sản xuất hoặc kho hàng, thiếu hook vấn đề mở đầu, nói giá cụ thể trong voice, hoặc sản phẩm không phải thời trang em bé thì không gọi là Chatbot 13 Shop Em Bé.
+Thiếu shop em bé hiện đại, sạch sẽ, đáng yêu với màu sắc nhẹ nhàng và biển hiệu mẹ và bé, dùng background xưởng sản xuất hoặc kho hàng, thiếu hook vấn đề mở đầu, nói giá cụ thể trong voice, sản phẩm không phải thời trang em bé, hoặc option Review Ma nơ canh dùng ma nơ canh cọc hay em bé thật thay búp bê full toàn thân thì không gọi là Chatbot 13 Shop Em Bé.
