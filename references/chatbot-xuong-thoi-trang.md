@@ -1,0 +1,157 @@
+# Chatbot 12 Xưởng Thời Trang
+
+Khi tạo trọn bộ, xuất trước một khung Prompt sheet sản phẩm nhiều góc 16:9 theo mục 2.1 của SKILL.md, rồi ảnh Mai và ba video. Sheet là khung bổ sung riêng, không đổi số Box 1–4 của ảnh Mai và video. Khi chỉ yêu cầu sheet hoặc một số cảnh, chỉ xuất phần được yêu cầu.
+
+Áp dụng sau khi người dùng chọn mẫu này. Dùng các quy tắc chung trong SKILL.md: Flow tại mục 1.3, prompt độc lập tại mục 1.4, đối chiếu sản phẩm tại mục 3.1, chống chữ tại mục 3.4, mô tả giọng tại mục 3.5, luật size tại mục 3.7 và định dạng tại mục 6. Từng prompt phải viết đủ nhân vật, trang phục, bối cảnh, sản phẩm và vai trò các ảnh đính kèm trực tiếp; VOICE ở cuối khung video. Không chèn ảnh tĩnh, đóng băng hay slideshow.
+
+**Kiểm duyệt hai lớp:** Sản phẩm phải qua kiểm duyệt đầu vào tại mục 0.1 của `SKILL.md` trước khi dùng chatbot này. Sau khi chọn chatbot, đọc và áp dụng [Kiểm duyệt chính sách TikTok](kiem-duyet-chinh-sach-tiktok.md) cùng tài liệu này; ngoại lệ riêng của chatbot không được phá sáu nhóm chung, câu khóa hoặc hook chứa khẳng định chưa có căn cứ phải sửa hoặc bỏ phần khẳng định đó và báo rõ cho người dùng.
+
+## Chọn biến thể bắt buộc
+
+Chatbot 12 có hai biến thể. Khi người dùng chọn Chatbot 12 mà chưa nói rõ biến thể, hỏi đúng một câu rồi chờ trả lời, chưa xuất prompt:
+
+> Chatbot 12 anh chọn biến thể **Xưởng Cắt Nhanh – Dùng Thử Thật** hay **Xưởng Một Shot – Cầm Sản Phẩm**?
+
+Nhận gọi tắt và không dấu: **cắt nhanh**, **dùng thử thật** là biến thể Xưởng Cắt Nhanh – Dùng Thử Thật; **một shot**, **cầm sản phẩm**, **xưởng một shot cầm sản phẩm** là biến thể Xưởng Một Shot – Cầm Sản Phẩm. Người dùng đã gọi rõ biến thể ngay khi chọn thì áp dụng trực tiếp, không hỏi lại.
+
+- **Xưởng Cắt Nhanh – Dùng Thử Thật:** cơ chế hiện tại. Ba cảnh 10 giây nhịp nhanh, Cảnh 2 chỉ cận cảnh chất liệu, chi tiết và form dáng, Cảnh 3 người dùng thử thật trong đời sống rồi quay lại xưởng chốt.
+- **Xưởng Một Shot – Cầm Sản Phẩm:** Mai mặc đồng phục công nhân đứng giữa lối xưởng sản xuất đúng mặt hàng, cầm sản phẩm trước ngực suốt video trong một góc quay cố định, demo tại chỗ như kéo khóa, mở ngăn, đội thử, đeo thử, mặc thử tại xưởng hoặc cầm vật so kích thước. Không cắt cận riêng, không chuyển sang cảnh dùng thử ngoài đời, không bàn trưng bày.
+
+Cả hai biến thể giữ nguyên phạm vi chỉ hàng thời trang, xưởng sản xuất đúng mặt hàng mỗi sản phẩm một xưởng khác nhau, đồng phục công nhân và luật size chung tại mục 3.7 của SKILL.md.
+
+## Dấu nhận diện và sản phẩm phù hợp
+
+**Chỉ dùng cho hàng thời trang:** quần áo nam, nữ, trẻ em; đồ trẻ em; giày dép; mũ và đồ đội, quàng, đeo; túi và phụ kiện thời trang. **Tất cả sản phẩm khác ngoài các loại trên đều không tạo được bằng Chatbot 12.** Gửi sản phẩm ngoài thời trang vào thì từ chối dùng mẫu này và chuyển sang chatbot khác, không cố ép vào xưởng thời trang.
+
+Model Mai mặc đồng phục công nhân, đứng trong xưởng hoặc nhà máy sản xuất đúng mặt hàng được upload, cầm sản phẩm trước ngực giới thiệu trực tiếp với camera. Background thay đổi theo từng sản phẩm, không cố định một background duy nhất: làm áo thì xưởng may áo, làm giày thì xưởng giày, làm túi thì xưởng túi, làm mũ thì xưởng mũ. Hậu cảnh có công nhân đang sản xuất chính mặt hàng đó, máy móc đúng ngành, sản phẩm cùng mẫu đang làm dở và thành phẩm trên bàn hai bên, tổng thể như công ty, xưởng, nhà máy thực thụ tại Việt Nam. Không dùng kho trống dựng sẵn dùng chung cho mọi sản phẩm.
+
+Biến thể **Xưởng Cắt Nhanh – Dùng Thử Thật** đúng **3 cảnh, mỗi cảnh 10 giây, tổng 30 giây**, nhịp nhanh. Không làm 4 cảnh như video mẫu gốc. Loại bỏ đoạn không cần thiết và lặp lại: không lặp khung Mai cầm sản phẩm ở Cảnh 2, không vuốt chất liệu nhiều lần, không vuốt chi tiết chính thành đoạn riêng, không nâng sản phẩm khoe form thành đoạn riêng, không liệt kê tình huống sử dụng chỉ bằng voice mà hình không có, không outro. Mỗi cảnh 3–4 nhịp cắt cứng, mỗi nhịp 2–3 giây, không shot nào giữ quá 3 giây.
+
+Biến thể **Xưởng Một Shot – Cầm Sản Phẩm** gồm ba clip 10 giây cùng một bố cục và góc máy trong xưởng, ghép nối để trông như một shot liên tục tổng 30 giây. Mỗi clip không HARD CUT, không cận cảnh riêng, không đổi địa điểm, không bàn trưng bày. Mai cầm sản phẩm trước ngực từ đầu đến cuối, chỉ thay hành động demo tại chỗ và voice theo từng clip; viết rõ tư thế tay và vị trí sản phẩm ở đầu và cuối mỗi clip để ghép nối hợp lý. Camera đứng yên hoặc push-in, pull-out rất nhẹ, không lia máy, không xoay quanh Mai để giả chuyển cảnh.
+
+## Phân tích sản phẩm và luật size
+
+Phân tích toàn bộ ảnh và mô tả: tên gọi ngắn, loại trang phục, đối tượng dùng, màu sắc, mặt rõ nhất, chất liệu và thành phần có căn cứ, cảm giác trên da, form dáng, chi tiết cài nhìn thấy thật, vấn đề khi sử dụng, hai cách cũ thất bại và tình huống dùng thử thật.
+
+**Luật size chung tại mục 3.7 của SKILL.md thay cho cổng đầy đủ kích thước cũ.** Sản phẩm đã xác nhận có size thì voice chỉ nhắc đúng một lần ở Cảnh 3 hoặc clip 3, ngay trước CTA: “Nhớ kiểm tra bảng size trước khi đặt để chọn đúng size.” Không đọc tên từng size, số đo chi tiết của từng size, khoảng tuổi, chiều cao hoặc cân nặng phù hợp từng size, và không nói “đủ size” trong voice. Thiếu dữ liệu size chi tiết không chặn xuất prompt; không tự bịa size, số đo hoặc bảng size.
+
+Cả hai biến thể giữ luật size này. Biến thể Xưởng Cắt Nhanh – Dùng Thử Thật chỉ cận bảng size thật ở Cảnh 2 khi có ảnh thật của listing rõ; không có ảnh thật thì cận chi tiết, chất liệu hoặc form dáng khác, không tự vẽ bảng size, thước đo hoặc số đo. Biến thể Xưởng Một Shot – Cầm Sản Phẩm không có hình cận bảng size; được cầm vật thật so kích thước như quả bóng, chai nước hoặc điện thoại khi hợp sản phẩm. Kích thước vật lý chính không phải phân loại size, ví dụ dài, rộng, cao của túi, vẫn được nêu khi đã xác nhận và cần cho ý bán hàng, nhưng không liệt kê theo từng size. Chỉ nêu thông tin có căn cứ. Góc chưa thấy ghi CHƯA THẤY trong phần phân tích gửi người dùng, không ghi lên sheet. Voice gọi đúng tên chi tiết cài nhìn thấy trên sản phẩm thật. Không nói quá như chống nắng tuyệt đối, an toàn cho mọi loại da hoặc giữ ấm mọi thời tiết.
+
+## Ảnh và bố cục
+
+Box 1 dọc 9:16 phong cách iPhone đời thường, ánh sáng trắng nhà xưởng. Mai rõ mặt và thân trên, mặc đồng phục công nhân gọn gàng, tóc buộc gọn, đứng giữa lối đi của xưởng hoặc nhà máy sản xuất đúng mặt hàng được upload tại Việt Nam, cầm sản phẩm bằng hai tay trước ngực, tay nữ thon gọn, trắng và đẹp. Sản phẩm nằm trung tâm, chiếm phần lớn nửa dưới khung hình, mặt rõ nhất hướng về camera, đúng tỷ lệ so với mặt và bàn tay. Công nhân hậu cảnh làm việc tự nhiên, không nhìn camera, không che sản phẩm. Biển hiệu và khẩu hiệu chất lượng được phép xuất hiện nếu hợp bối cảnh, không bắt buộc.
+
+Biến thể Xưởng Cắt Nhanh – Dùng Thử Thật: Cảnh 1 ở trong xưởng với khung Mai cầm sản phẩm. Cảnh 2 chỉ cận cảnh chất liệu, chi tiết cài và form dáng, không lặp khung Mai cầm sản phẩm. Cảnh 3 mở bằng người dùng thử thật đúng đối tượng trong đời sống, 3 giây cuối HARD CUT quay lại xưởng đúng bố cục Cảnh 1 để chốt. Biến thể Xưởng Một Shot – Cầm Sản Phẩm: cả ba clip dùng đúng bố cục Box 1, Mai đứng giữa lối xưởng cầm sản phẩm trước ngực, công nhân sản xuất chính mặt hàng đó ở hậu cảnh, sản phẩm cùng mẫu xếp hai bên, không bàn trưng bày tiền cảnh. Giữ đúng màu sắc, họa tiết, form dáng, tỷ lệ, chi tiết cài và đường may của sản phẩm. Không tả lại sản phẩm trong prompt video, không PRODUCT LOCK. Chữ và số trên sản phẩm đúng tuyệt đối.
+
+Ingredients Flow mỗi cảnh: Mai.jpg nguyên file lấy mặt từ ảnh chính góc trái trên, ảnh sản phẩm thật và ảnh Box 1 làm bối cảnh. Cảnh dùng thử của biến thể Xưởng Cắt Nhanh – Dùng Thử Thật dùng thêm ảnh người dùng đúng đối tượng khi cần; biến thể Xưởng Một Shot – Cầm Sản Phẩm không dùng ảnh người dùng thử ngoài đời. Omni 1.1 Flash, 9:16, 720p, 10 giây, x1. Không tạo hoặc sửa ảnh trên Flow. Gửi prompt hình kèm VOICE nguyên văn.
+
+## Voice
+
+- Xưng em. Gọi người xem theo đối tượng dùng: đồ nữ gọi chị em, đồ nam gọi anh em, đồ trẻ em gọi các mẹ, đồ unisex gọi anh chị.
+- Giọng nữ miền Bắc nói nhanh, dứt khoát như livestream bán hàng; ghi đầy đủ trong từng prompt trước VOICE, không dẫn “cùng giọng cảnh trước”.
+- **48–52 từ mỗi cảnh**, nhịp nhanh, bắt đầu ngay giây 0, mỗi câu gánh một ý, không câu thừa, không lặp ý đã nói ở cảnh trước. Không phụ đề.
+- Không đọc giá cụ thể, số tiền, phần trăm giảm hoặc mức trợ giá. Được nói giá hạt dẻ hoặc giá ưu đãi một lần ở cảnh cuối.
+- Không nói chính hãng, chuyên phân phối, mở bán TikTok hoặc giá theo tài khoản.
+
+Câu khóa:
+
+- [Tình huống sử dụng] mà [cách cũ thứ nhất] thì [thất bại thứ nhất], [cách cũ thứ hai] thì [thất bại thứ hai].
+- [Chị em, anh em hoặc các mẹ] đổi sang [sản phẩm thời trang] này cho [lợi ích cảm giác chính] nhé.
+- Chất liệu [chất liệu có căn cứ] [cảm giác trên da], form [form dáng] dùng vào [độ thoải mái khi vận động].
+- Nhớ kiểm tra bảng size trước khi đặt để chọn đúng size.
+- Giá hạt dẻ, [chị em, anh em hoặc các mẹ] bấm ngay vào giỏ hàng góc trái bên dưới để sắm nhé.
+
+## Timeline biến thể Xưởng Cắt Nhanh – Dùng Thử Thật
+
+### Cảnh 1 — Vấn đề, hai cách cũ thất bại, giải pháp
+
+- 0–3s: Mai mặc đồng phục công nhân đứng trong xưởng sản xuất đúng mặt hàng, cầm sản phẩm trước ngực, nêu vấn đề ngay.
+- 3–6s: Mai đưa sản phẩm gần camera hơn, nói hai cách cũ thất bại, công nhân vẫn sản xuất chính mặt hàng đó ở hậu cảnh.
+- 6–10s: Mai vuốt nhẹ mặt chính của sản phẩm đúng một lần, giới thiệu sản phẩm giải pháp và lợi ích cảm giác chính.
+
+VOICE 48–52 từ: tình huống sử dụng khó chịu → cách cũ thứ nhất thất bại → cách cũ thứ hai thất bại → sản phẩm giải pháp → lợi ích cảm giác chính.
+
+### Cảnh 2 — Chất liệu, chi tiết, form dáng
+
+Chỉ cận cảnh, không lặp khung Mai cầm sản phẩm:
+
+- 0–3s: cận cảnh tay vuốt và bóp nhẹ chất liệu đúng một lần cho thấy độ mềm và cảm giác trên da.
+- 3–6s: cận cảnh chi tiết thiết kế chính, thao tác chi tiết cài đúng như sản phẩm thật và kéo nhẹ cho thấy form dáng.
+- 6–10s: cận cảnh form dáng và chi tiết thiết kế còn lại của sản phẩm thật; chỉ cận bảng size thật của listing khi có ảnh thật rõ, số trên bảng size phải đúng tuyệt đối, không để AI tự vẽ bảng size, thước đo hoặc số đo.
+
+VOICE 48–52 từ: chất liệu và cảm giác trên da → chi tiết thiết kế chính → form dáng khi vận động → lợi ích sử dụng cụ thể. Không liệt kê size hoặc số đo từng size ở cảnh này.
+
+### Cảnh 3 — Dùng thử thật và chốt ở xưởng
+
+- 0–4s: người dùng thử thật đúng đối tượng ở tình huống thứ nhất, vận động tự nhiên cho thấy form dáng và độ thoải mái.
+- 4–7s: HARD CUT sang tình huống sử dụng thứ hai, vẫn người dùng thử thật, không liệt kê thêm tình huống chỉ bằng voice.
+- 7–10s: HARD CUT quay lại xưởng đúng bố cục Cảnh 1, Mai cầm sản phẩm trước ngực, chỉ tay xuống phía dưới khung hình và mỉm cười chốt lời.
+
+VOICE 48–52 từ: hai tình huống sử dụng có hình thật → câu nhắc kiểm tra bảng size theo mục 3.7 khi sản phẩm có size → giá hạt dẻ → bấm giỏ hàng góc trái bên dưới.
+
+## Timeline biến thể Xưởng Một Shot – Cầm Sản Phẩm
+
+Ba clip cùng bố cục Box 1 và một góc máy cố định, ghép như một shot liên tục. Không HARD CUT trong clip, không cận cảnh riêng, không đổi địa điểm, không bàn trưng bày. Mai cầm sản phẩm trước ngực suốt ba clip, công nhân sản xuất chính mặt hàng đó ở hậu cảnh.
+
+### Clip 1 — Vấn đề, hai cách cũ thất bại, giải pháp
+
+- 0–3s: Mai mặc đồng phục công nhân đứng giữa lối xưởng sản xuất đúng mặt hàng, cầm sản phẩm bằng hai tay trước ngực, nêu vấn đề ngay.
+- 3–6s: Mai đưa sản phẩm gần camera hơn trong cùng khung, một tay chỉ chi tiết chính, nói hai cách cũ thất bại.
+- 6–10s: Mai vuốt nhẹ mặt chính của sản phẩm đúng một lần, giới thiệu sản phẩm giải pháp và lợi ích cảm giác chính, kết clip ở tư thế cầm rõ để nối sang clip 2.
+
+VOICE 48–52 từ: tình huống sử dụng khó chịu → cách cũ thứ nhất thất bại → cách cũ thứ hai thất bại → sản phẩm giải pháp → lợi ích cảm giác chính.
+
+### Clip 2 — Demo tại chỗ, chất liệu, chi tiết, form dáng
+
+- 0–3s: Mai bóp nhẹ hoặc vuốt chất liệu đúng một lần ngay trên sản phẩm đang cầm, cho thấy độ mềm và cảm giác trên da.
+- 3–6s: Mai thao tác chi tiết cài thật tại chỗ như kéo khóa, mở ngăn, cài nút, chỉnh quai, kéo dây rút, đúng cấu tạo sản phẩm thật, không tác động vào chỗ chưa thấy rõ trong ảnh thật.
+- 6–10s: Mai giữ sản phẩm ổn định trước ngực, một tay chỉ form dáng hoặc cầm vật thật so kích thước khi hợp sản phẩm.
+
+VOICE 48–52 từ: chất liệu và cảm giác trên da → chi tiết thiết kế chính đang demo → form dáng khi vận động → lợi ích sử dụng cụ thể. Không liệt kê size hoặc số đo từng size ở clip này.
+
+### Clip 3 — Dùng thử tại xưởng và chốt cùng khung
+
+- 0–4s: Mai dùng thử sản phẩm ngay tại chỗ trong xưởng đúng cách dùng thật: đeo túi, đội mũ, mặc áo khoác ngoài đồng phục, xỏ giày, đeo kính hoặc bỏ đồ thật vào túi, vận động nhẹ cho thấy form dáng.
+- 4–7s: Mai tháo hoặc hạ sản phẩm về trước ngực, demo thêm một thao tác dùng thật khác tại chỗ hoặc cầm vật so sức chứa, không liệt kê tình huống chỉ bằng voice mà hình không có.
+- 7–10s: Mai cầm sản phẩm trước ngực đúng bố cục đầu video, chỉ tay xuống phía dưới khung hình và mỉm cười chốt lời, giữ hình đến hết clip.
+
+VOICE 48–52 từ: hai thao tác dùng thật tại xưởng có hình thật → câu nhắc kiểm tra bảng size theo mục 3.7 khi sản phẩm có size → giá hạt dẻ → bấm giỏ hàng góc trái bên dưới.
+
+## Đồng nhất và xoay vòng
+
+Giữ gương mặt Mai, đồng phục công nhân, sản phẩm và bố cục Cảnh 1 nhất quán trong cùng một video. Xoay vòng mặt hàng thời trang, đối tượng dùng, vấn đề mở đầu, hai cách cũ thất bại, chi tiết cận cảnh, bối cảnh dùng thử thật và tình huống sử dụng. Mỗi sản phẩm dựng một xưởng hoặc nhà máy sản xuất riêng đúng mặt hàng đó, không dùng lại background của sản phẩm trước.
+
+Không xoay vòng bằng cách bỏ xưởng sản xuất, bỏ đồng phục công nhân, đổi sang kho hàng đóng gói, quầy chợ, siêu thị hoặc cửa hàng chuyên ngành. Biến thể Xưởng Cắt Nhanh – Dùng Thử Thật không bỏ cảnh dùng thử thật ngoài đời; biến thể Xưởng Một Shot – Cầm Sản Phẩm không có cảnh dùng thử ngoài đời theo đúng biến thể, nhưng không bỏ demo và dùng thử tại chỗ trong xưởng. Không áp dụng cho sản phẩm ngoài thời trang.
+
+## Ví dụ mẫu: áo choàng ếch cho bé
+
+VOICE Cảnh 1, 48 từ: “Đèo con đi dưới trời nắng chang chang mà trùm khăn thì tuột lên tuột xuống. Mặc áo khoác dày cộm thì con ngứa ngáy khóc suốt cả đường. Các mẹ đổi sang ngay chiếc áo choàng ếch xanh này cho bé vừa mát vừa thích thú nhé.”
+
+VOICE Cảnh 2, 52 từ: “Chất vải cotton mềm mịn mát tay thoáng khí an toàn cho làn da non nớt nhạy cảm của bé. Mũ ếch che trọn đầu và gáy, nút cài cổ tiện lợi, form cánh dơi rộng rãi, bé cử động thoải mái, mẹ mặc vào cởi ra cũng nhanh gọn lắm nhé.”
+
+VOICE Cảnh 3, 51 từ: “Bé mặc vào chạy nhảy thoải mái, mẹ dùng che nắng đi xe máy hay giữ ấm phòng máy lạnh đều tiện. Nhớ kiểm tra bảng size trước khi đặt để chọn đúng size. Giá hạt dẻ, các mẹ bấm ngay giỏ hàng góc trái bên dưới sắm cho bé nhé.”
+
+## Checklist riêng
+
+1. Sản phẩm thuộc hàng thời trang. Ngoài thời trang là sai chatbot, chuyển sang chatbot khác.
+2. Đúng sheet, Box 1 và ba cảnh hoặc ba clip theo biến thể đã chọn, VOICE cuối khung video.
+3. Box 1 có Mai mặc đồng phục công nhân cầm sản phẩm trong xưởng hoặc nhà máy sản xuất đúng mặt hàng được upload, background dựng riêng cho sản phẩm này.
+4. Hậu cảnh có công nhân đang sản xuất chính mặt hàng đó, máy móc đúng ngành và sản phẩm cùng mẫu, như công ty, xưởng, nhà máy thực thụ tại Việt Nam.
+5. Cảnh 1 hoặc clip 1 mở bằng vấn đề và hai cách cũ thất bại, rồi đưa sản phẩm giải pháp.
+6. Biến thể Xưởng Cắt Nhanh – Dùng Thử Thật: Cảnh 2 chỉ cận cảnh chất liệu một lần, chi tiết cài và form dáng, không lặp khung Mai cầm sản phẩm của Cảnh 1. Biến thể Xưởng Một Shot – Cầm Sản Phẩm: clip 2 demo chất liệu và chi tiết cài tại chỗ trong cùng khung cầm sản phẩm, không cận cảnh riêng.
+7. Luật size chung tại mục 3.7 ở cả hai biến thể: sản phẩm có size thì Cảnh 3 hoặc clip 3 có đúng một lần “Nhớ kiểm tra bảng size trước khi đặt để chọn đúng size.” ngay trước CTA; không liệt kê tên size, số đo từng size, khoảng tuổi, chiều cao hoặc cân nặng từng size, không nói “đủ size”. Hình cận bảng size thật chỉ khi có ảnh thật và chỉ ở biến thể Xưởng Cắt Nhanh – Dùng Thử Thật. Thiếu dữ liệu size chi tiết không chặn xuất prompt, không bịa số đo.
+8. Voice gọi đúng tên chi tiết cài nhìn thấy trên sản phẩm thật.
+9. Biến thể Xưởng Cắt Nhanh – Dùng Thử Thật: Cảnh 3 có người dùng thử thật đúng đối tượng ở hai tình huống có hình thật, không liệt kê tình huống chỉ bằng voice. Biến thể Xưởng Một Shot – Cầm Sản Phẩm: clip 3 có hai thao tác dùng thử tại chỗ trong xưởng có hình thật.
+10. Biến thể Xưởng Cắt Nhanh – Dùng Thử Thật: Cảnh 3 quay lại xưởng đúng bố cục Cảnh 1 trong 3 giây cuối, chỉ tay xuống giỏ hàng. Biến thể Xưởng Một Shot – Cầm Sản Phẩm: chốt ở cùng khung cầm sản phẩm, chỉ tay xuống giỏ hàng.
+11. Biến thể Xưởng Cắt Nhanh – Dùng Thử Thật: đúng 3 cảnh, mỗi cảnh 3–4 nhịp cắt cứng 2–3 giây, không shot nào giữ quá 3 giây. Biến thể Xưởng Một Shot – Cầm Sản Phẩm: đúng ba clip cùng bố cục và góc máy, không HARD CUT trong clip, không cận cảnh riêng, không đổi địa điểm, không bàn trưng bày. Cả hai biến thể không đoạn lặp và không outro.
+12. Voice 48–52 từ mỗi cảnh, xưng em, gọi đúng đối tượng dùng.
+13. Không giá cụ thể, số tiền, phần trăm giảm hoặc mức trợ giá. Giá hạt dẻ chỉ nói một lần ở cảnh cuối.
+14. Chất liệu và công dụng có căn cứ, không bịa thành phần hoặc công dụng.
+15. Không chính hãng, chuyên phân phối, mở bán TikTok hoặc giá theo tài khoản.
+16. Không kho hàng đóng gói, quầy chợ, siêu thị, cửa hàng chuyên ngành hoặc outro TikTok.
+17. Không phụ đề, không watermark ngoài logo hậu kỳ.
+18. Prompt video không tả lại sản phẩm, không PRODUCT LOCK.
+19. Đã hỏi chọn biến thể Xưởng Cắt Nhanh – Dùng Thử Thật hay Xưởng Một Shot – Cầm Sản Phẩm khi người dùng chọn Chatbot 12 mà chưa nói rõ biến thể, và áp dụng đúng biến thể đã chọn.
+20. Biến thể Xưởng Một Shot – Cầm Sản Phẩm giữ Mai cầm sản phẩm trước ngực suốt ba clip, demo tại chỗ trong xưởng, không bàn trưng bày, không cảnh dùng thử ngoài đời.
+
+Thiếu xưởng sản xuất đúng mặt hàng, dùng background cố định chung cho mọi sản phẩm, thiếu hook vấn đề hai cách cũ thất bại, liệt kê size trong voice thay vì nhắc kiểm tra bảng size theo mục 3.7, hoặc sản phẩm không phải hàng thời trang thì không gọi là Chatbot 12 Xưởng Thời Trang. Biến thể Xưởng Cắt Nhanh – Dùng Thử Thật thiếu dùng thử thật ngoài đời, hoặc biến thể Xưởng Một Shot – Cầm Sản Phẩm có cắt cận riêng, đổi địa điểm, bàn trưng bày hay cảnh dùng thử ngoài đời, đều là sai biến thể.
