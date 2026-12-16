@@ -22,7 +22,7 @@ Không tự dựng mặt sau, đáy, lớp keo, cấu tạo bên trong hoặc đ
 
 Viết đầy đủ sản phẩm, mẫu/màu, hình dáng/cấu tạo nhìn thấy, vật liệu có căn cứ, sáu ô cụ thể, nền và ánh sáng ngay trong một prompt. Chỉ viện dẫn ảnh được đính kèm trực tiếp trong chính lần tạo. Thay toàn bộ chỗ trống bằng nội dung cụ thể trước khi xuất.
 
-Sheet giúp đối chiếu nhận diện sản phẩm, không phải ảnh mở đầu của video và không đổi mặc định Flow Thành phần. Không đưa nguyên lưới sáu ô vào clip, không tạo slideshow. Khi cần ảnh đầu vào video, ưu tiên ảnh góc riêng của sản phẩm và ảnh Mai; nếu dùng sheet đính kèm thì chỉ dùng để tham chiếu thiết kế, tạo cảnh quay chuyển động thật một khung.
+Sheet giúp đối chiếu nhận diện sản phẩm, không phải ảnh mở đầu của video và không phải ảnh mở đầu của video. Không đưa nguyên lưới sáu ô vào clip, không tạo slideshow. Khi cần ảnh đầu vào video, ưu tiên ảnh góc riêng của sản phẩm và ảnh Mai; nếu dùng sheet đính kèm thì chỉ dùng để tham chiếu thiết kế, tạo cảnh quay chuyển động thật một khung.
 
 ## Nội dung cần có trong mỗi prompt sheet
 

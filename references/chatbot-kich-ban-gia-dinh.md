@@ -2,7 +2,7 @@
 
 Khi tạo trọn bộ, xuất trước một khung Prompt sheet sản phẩm nhiều góc 16:9 theo mục 2.1 của SKILL.md, rồi ảnh Mai và ba video. Sheet là khung bổ sung riêng, không đổi số Box 1–4 của ảnh Mai và video. Khi chỉ yêu cầu sheet hoặc một số cảnh, chỉ xuất phần được yêu cầu.
 
-Áp dụng sau khi người dùng chọn mẫu này. Dùng các quy tắc chung trong SKILL.md: Flow tại mục 1.3, prompt độc lập tại mục 1.4, đối chiếu sản phẩm tại mục 3.1, chống chữ tại mục 3.4, mô tả giọng tại mục 3.5, luật size tại mục 3.7 và định dạng tại mục 6. Từng prompt phải viết đủ nhân vật, trang phục, bối cảnh, sản phẩm và vai trò các ảnh đính kèm trực tiếp; VOICE ở cuối khung video. Không chèn ảnh tĩnh, đóng băng hay slideshow.
+Áp dụng sau khi người dùng chọn mẫu này. Dùng các quy tắc chung trong SKILL.md: chế độ gắn ảnh tại mục 1.3, prompt độc lập tại mục 1.4, đối chiếu sản phẩm tại mục 3.1, chống chữ tại mục 3.4, mô tả giọng tại mục 3.5, luật size tại mục 3.7 và định dạng tại mục 6. Từng prompt phải viết đủ nhân vật, trang phục, bối cảnh, sản phẩm và vai trò các ảnh đính kèm trực tiếp; VOICE ở cuối khung video. Không chèn ảnh tĩnh, đóng băng hay slideshow.
 
 **Kiểm duyệt hai lớp:** Sản phẩm phải qua kiểm duyệt đầu vào tại mục 0.1 của `SKILL.md` trước khi dùng chatbot này. Sau khi chọn chatbot, đọc và áp dụng [Kiểm duyệt chính sách TikTok](kiem-duyet-chinh-sach-tiktok.md) cùng tài liệu này; ngoại lệ riêng của chatbot không được phá sáu nhóm chung, câu khóa hoặc hook chứa khẳng định chưa có căn cứ phải sửa hoặc bỏ phần khẳng định đó và báo rõ cho người dùng.
 
@@ -91,7 +91,7 @@ Khi tạo ảnh phải hỏi người dùng tạo bằng Muse hay ChatGPT nếu 
 
 # 8. PROMPT VIDEO
 
-Mặc định Flow Thành phần, Ingredients to Video, cho cả ba cảnh. Chỉ dùng Start Frame khi Dao yêu cầu tạo ảnh riêng từng cảnh.
+Không mặc định công cụ hay chế độ gắn ảnh cho cả ba cảnh. Chỉ dùng ảnh mở đầu riêng khi Dao yêu cầu tạo ảnh riêng từng cảnh.
 
 Mỗi prompt độc lập, không tham chiếu chéo Box hoặc cảnh trước, chỉ viện dẫn ảnh đính kèm trực tiếp trong chính lần tạo hiện tại, gọi ảnh bằng đặc điểm nhìn thấy. Prompt không tả lại sản phẩm chi tiết và không PRODUCT LOCK, để mô hình giữ sản phẩm từ ảnh thành phần.
 

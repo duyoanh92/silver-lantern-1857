@@ -4,7 +4,7 @@
 
 Khi tạo trọn bộ, xuất trước một khung Prompt sheet sản phẩm nhiều góc 16:9 theo mục 2.1 của SKILL.md, rồi ảnh Mai và ba video. Sheet là khung bổ sung riêng, không đổi số Box 1–4 của ảnh Mai và video. Khi chỉ yêu cầu sheet hoặc một số cảnh, chỉ xuất phần được yêu cầu.
 
-Áp dụng sau khi người dùng chọn 4. Dùng nhận diện Mai, đối chiếu sản phẩm và quy tắc chung ở SKILL.md: chế độ Flow tại mục 1.3, mỗi prompt độc lập tại mục 1.4, chống chữ thừa tại mục 3.4, mô tả giọng đọc tại mục 3.5, luật size tại mục 3.7 và định dạng tại mục 6. Mặc định dùng Thành phần; chỉ dùng Start Frame khi người dùng yêu cầu ảnh riêng từng cảnh. Mỗi prompt video phải mô tả đầy đủ nhân vật, trang phục, kho, sản phẩm, vai trò các ảnh đính kèm trực tiếp và giọng đọc; không gọi ngầm Box khác hay cảnh trước.
+Áp dụng sau khi người dùng chọn 4. Dùng nhận diện Mai, đối chiếu sản phẩm và quy tắc chung ở SKILL.md: chế độ gắn ảnh tại mục 1.3, mỗi prompt độc lập tại mục 1.4, chống chữ thừa tại mục 3.4, mô tả giọng đọc tại mục 3.5, luật size tại mục 3.7 và định dạng tại mục 6. Mặc định dùng Thành phần; chỉ dùng Start Frame khi người dùng yêu cầu ảnh riêng từng cảnh. Mỗi prompt video phải mô tả đầy đủ nhân vật, trang phục, kho, sản phẩm, vai trò các ảnh đính kèm trực tiếp và giọng đọc; không gọi ngầm Box khác hay cảnh trước.
 
 **Kiểm duyệt hai lớp:** Sản phẩm phải qua kiểm duyệt đầu vào tại mục 0.1 của `SKILL.md` trước khi dùng chatbot này. Sau khi chọn chatbot, đọc và áp dụng [Kiểm duyệt chính sách TikTok](kiem-duyet-chinh-sach-tiktok.md) cùng tài liệu này; ngoại lệ riêng của chatbot không được phá sáu nhóm chung, câu khóa hoặc hook chứa khẳng định chưa có căn cứ phải sửa hoặc bỏ phần khẳng định đó và báo rõ cho người dùng.
 
@@ -102,7 +102,7 @@ Không thêm “bấm giỏ hàng”, “kiểm tra giá”, “chốt đơn” 
 - Hành động phải khớp từng phần VOICE.
 - Sản phẩm trong kho, demo, tủ bảo quản và nơi cất giữ phải đúng mẫu, đúng màu, đúng bao bì và đúng kích thước tương đối.
 - Không phụ đề, watermark, chữ quảng cáo mới hoặc logo mới.
-- Nếu cần dựng riêng các shot rồi ghép, giữ đúng mốc HARD CUT, dùng video chuyển động thật và một VOICE liên tục cho toàn cảnh, tổng 10 giây. Không tự chuyển khỏi chế độ Flow đã xác định tại mục 1.3 chỉ vì có ảnh tham chiếu chung. Nếu công cụ không đọc hết lời thoại trong 10 giây, giữ khung và số từ của mẫu, ưu tiên thu voice riêng rồi căn với video; không tự bỏ shot hoặc tăng thời lượng.
+- Nếu cần dựng riêng các shot rồi ghép, giữ đúng mốc HARD CUT, dùng video chuyển động thật và một VOICE liên tục cho toàn cảnh, tổng 10 giây. Không tự chuyển khỏi chế độ gắn ảnh đã xác định tại mục 1.3 chỉ vì có ảnh tham chiếu chung. Nếu công cụ không đọc hết lời thoại trong 10 giây, giữ khung và số từ của mẫu, ưu tiên thu voice riêng rồi căn với video; không tự bỏ shot hoặc tăng thời lượng.
 
 ## Định dạng đầu ra · Chatbot 4 Kho Đóng Gói – Hook Chính Hãng Yên Tâm
 

@@ -27,7 +27,7 @@ PROMPT SHEET SẢN PHẨM NHIỀU GÓC 16:9 theo mục 2.1 của SKILL.md, rồi
 
 Mỗi cảnh video dài 10 giây, tỷ lệ dọc 9:16. Tổng cộng đúng 3 cảnh.
 
-Mặc định dùng Flow Thành phần theo SKILL.md. Chỉ dùng Start Frame khi người dùng yêu cầu ảnh riêng từng cảnh. Ảnh người bán và sản phẩm phải được đính kèm trực tiếp vào chính lần tạo video; gọi ảnh bằng nội dung nhìn thấy, không gọi bằng số Box hoặc cảnh khác. Mỗi prompt viết đầy đủ tỷ lệ, thời lượng, kiểu quay iPhone, ánh sáng, bối cảnh, người bán, sản phẩm và vai trò ảnh đính kèm, không dựa vào câu lệnh trước.
+Không mặc định công cụ hay chế độ gắn ảnh, theo mục 1.3 của SKILL.md. Chỉ dùng ảnh mở đầu riêng khi người dùng yêu cầu ảnh riêng từng cảnh. Ảnh người bán và sản phẩm phải được đính kèm trực tiếp vào chính lần tạo video; gọi ảnh bằng nội dung nhìn thấy, không gọi bằng số Box hoặc cảnh khác. Mỗi prompt viết đầy đủ tỷ lệ, thời lượng, kiểu quay iPhone, ánh sáng, bối cảnh, người bán, sản phẩm và vai trò ảnh đính kèm, không dựa vào câu lệnh trước.
 
 
 Không hỏi thêm khi thông tin sản phẩm đã đầy đủ.

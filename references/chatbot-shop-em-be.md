@@ -2,7 +2,7 @@
 
 Khi tạo trọn bộ, xuất trước một khung Prompt sheet sản phẩm nhiều góc 16:9 theo mục 2.1 của SKILL.md, rồi ảnh Mai và ba video. Sheet là khung bổ sung riêng, không đổi số Box 1–4 của ảnh Mai và video. Khi chỉ yêu cầu sheet hoặc một số cảnh, chỉ xuất phần được yêu cầu.
 
-Áp dụng sau khi người dùng chọn mẫu này. Dùng các quy tắc chung trong SKILL.md: Flow tại mục 1.3, prompt độc lập tại mục 1.4, đối chiếu sản phẩm tại mục 3.1, chống chữ tại mục 3.4, mô tả giọng tại mục 3.5, luật size tại mục 3.7 và định dạng tại mục 6. Từng prompt phải viết đủ nhân vật, trang phục, bối cảnh, sản phẩm và vai trò các ảnh đính kèm trực tiếp; VOICE ở cuối khung video. Không chèn ảnh tĩnh, đóng băng hay slideshow.
+Áp dụng sau khi người dùng chọn mẫu này. Dùng các quy tắc chung trong SKILL.md: chế độ gắn ảnh tại mục 1.3, prompt độc lập tại mục 1.4, đối chiếu sản phẩm tại mục 3.1, chống chữ tại mục 3.4, mô tả giọng tại mục 3.5, luật size tại mục 3.7 và định dạng tại mục 6. Từng prompt phải viết đủ nhân vật, trang phục, bối cảnh, sản phẩm và vai trò các ảnh đính kèm trực tiếp; VOICE ở cuối khung video. Không chèn ảnh tĩnh, đóng băng hay slideshow.
 
 **Kiểm duyệt hai lớp:** Sản phẩm phải qua kiểm duyệt đầu vào tại mục 0.1 của `SKILL.md` trước khi dùng chatbot này. Sau khi chọn chatbot, đọc và áp dụng [Kiểm duyệt chính sách TikTok](kiem-duyet-chinh-sach-tiktok.md) cùng tài liệu này; ngoại lệ riêng của chatbot không được phá sáu nhóm chung, câu khóa hoặc hook chứa khẳng định chưa có căn cứ phải sửa hoặc bỏ phần khẳng định đó và báo rõ cho người dùng.
 
@@ -84,7 +84,7 @@ Model Mai mặc thường phục nhẹ nhàng, váy hoặc áo sáng màu tự n
 # 5. KHÓA ẢNH THAM CHIẾU
 
 - Ảnh nhận diện Mai.jpg dùng nguyên file, lấy gương mặt ở ảnh chính góc trái trên của character sheet, không crop chân dung riêng.
-- Ingredients Flow mỗi cảnh gồm Mai.jpg nguyên file, ảnh sản phẩm thật và ảnh Box 1 làm bối cảnh shop.
+- Ảnh tham chiếu đính kèm mỗi cảnh gồm Mai.jpg nguyên file, ảnh sản phẩm thật và ảnh Box 1 làm bối cảnh shop.
 - Mỗi cảnh một ảnh sản phẩm thật, khớp góc cảnh đó. Sản phẩm nhiều góc thì tạo ảnh tham chiếu riêng cho từng cảnh.
 - Giữ đúng màu sắc, họa tiết, form dáng, tỷ lệ, chi tiết cài và đường may của sản phẩm. Chữ và số trên sản phẩm đúng tuyệt đối.
 - Prompt video không tả lại sản phẩm, không PRODUCT LOCK. Gọi ảnh đính kèm bằng đặc điểm nhìn thấy, mỗi prompt độc lập, không tham chiếu chéo Box hoặc cảnh trước.

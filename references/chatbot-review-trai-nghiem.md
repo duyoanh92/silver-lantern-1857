@@ -85,7 +85,7 @@ Khi tạo ảnh phải hỏi người dùng tạo bằng Muse hay ChatGPT nếu 
 
 ## 8. Prompt video
 
-Mặc định Flow Thành phần, Ingredients to Video, cho cả ba cảnh. Chỉ dùng Start Frame khi người dùng yêu cầu tạo ảnh riêng từng cảnh.
+Không mặc định công cụ hay chế độ gắn ảnh cho cả ba cảnh. Chỉ dùng ảnh mở đầu riêng khi người dùng yêu cầu tạo ảnh riêng từng cảnh.
 
 Mỗi prompt độc lập, không tham chiếu chéo Box hoặc cảnh trước, chỉ viện dẫn ảnh đính kèm trực tiếp trong chính lần tạo hiện tại, gọi ảnh bằng đặc điểm nhìn thấy. Prompt không tả lại sản phẩm chi tiết và không PRODUCT LOCK, để mô hình giữ sản phẩm từ ảnh thành phần.
 
