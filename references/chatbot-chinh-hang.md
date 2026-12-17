@@ -4,7 +4,7 @@
 
 Khi tạo trọn bộ, xuất trước một khung Prompt sheet sản phẩm nhiều góc 16:9 theo mục 2.1 của SKILL.md, rồi ảnh Mai và ba video. Sheet là khung bổ sung riêng, không đổi số Box 1–4 của ảnh Mai và video. Khi chỉ yêu cầu sheet hoặc một số cảnh, chỉ xuất phần được yêu cầu.
 
-Áp dụng sau khi người dùng chọn 4. Dùng nhận diện Mai, đối chiếu sản phẩm và quy tắc chung ở SKILL.md: chế độ gắn ảnh tại mục 1.3, mỗi prompt độc lập tại mục 1.4, chống chữ thừa tại mục 3.4, mô tả giọng đọc tại mục 3.5, luật size tại mục 3.7 và định dạng tại mục 6. Mặc định dùng Thành phần; chỉ dùng Start Frame khi người dùng yêu cầu ảnh riêng từng cảnh. Mỗi prompt video phải mô tả đầy đủ nhân vật, trang phục, kho, sản phẩm, vai trò các ảnh đính kèm trực tiếp và giọng đọc; không gọi ngầm Box khác hay cảnh trước.
+Áp dụng sau khi người dùng chọn 4. Dùng nhận diện Mai, đối chiếu sản phẩm và quy tắc chung ở SKILL.md: chế độ gắn ảnh tại mục 1.3, mỗi prompt độc lập tại mục 1.4, chống chữ thừa tại mục 3.4, mô tả giọng đọc tại mục 3.5, luật size tại mục 3.7 và định dạng tại mục 6. Chế độ gắn ảnh theo mục 1.3 của SKILL.md, người dùng chọn từng lần chạy; chỉ dùng Start Frame khi người dùng yêu cầu ảnh riêng từng cảnh. Mỗi prompt video phải mô tả đầy đủ nhân vật, trang phục, kho, sản phẩm, vai trò các ảnh đính kèm trực tiếp và giọng đọc; không gọi ngầm Box khác hay cảnh trước.
 
 **Kiểm duyệt hai lớp:** Sản phẩm phải qua kiểm duyệt đầu vào tại mục 0.1 của `SKILL.md` trước khi dùng chatbot này. Sau khi chọn chatbot, đọc và áp dụng [Kiểm duyệt chính sách TikTok](kiem-duyet-chinh-sach-tiktok.md) cùng tài liệu này; ngoại lệ riêng của chatbot không được phá sáu nhóm chung, câu khóa hoặc hook chứa khẳng định chưa có căn cứ phải sửa hoặc bỏ phần khẳng định đó và báo rõ cho người dùng.
 
