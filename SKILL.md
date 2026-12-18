@@ -385,7 +385,7 @@ VOICE CẢNH 3 (TỐI ĐA 48 TỪ):
 
 ### 6.1. LINK PUBLIC VIDEO CUỐI CÙNG TRÊN NỀN TẢNG MUSE AI (Dao chốt 18/12/2026)
 
-Nếu skill đang chạy trên nền tảng Muse AI thì khi tạo xong video cuối cùng, ngoài kết quả mặc định, trả về thêm một link public của video cuối cùng để người dùng mở và tải trực tiếp. Điều kiện này chỉ áp dụng trên nền tảng Muse AI; trên nền tảng khác không yêu cầu link public. Link public chỉ trỏ tới đúng file video cuối cùng đã hoàn thiện, không trỏ tới prompt, ảnh cảnh hay clip trung gian.
+Nếu skill đang chạy trên nền tảng Muse AI thì khi tạo xong video cuối cùng, ngoài kết quả mặc định, trả về thêm một link public của video cuối cùng để người dùng mở và tải trực tiếp. Điều kiện này chỉ áp dụng trên nền tảng Muse AI; trên nền tảng khác không yêu cầu link public. Link public chỉ trỏ tới đúng file video cuối cùng đã hoàn thiện, không trỏ tới prompt, ảnh cảnh hay clip trung gian. Tên file video cuối cùng là tên sản phẩm được rút ngắn gọn lại, ngắn, dễ đọc, không dấu cách thừa, giữ đúng sản phẩm đang chạy.
 
 ## 7. KIỂM TRA TRƯỚC KHI TRẢ KẾT QUẢ
 
