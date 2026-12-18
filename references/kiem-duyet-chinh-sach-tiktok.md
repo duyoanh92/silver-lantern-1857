@@ -1,4 +1,4 @@
-# Kiểm duyệt chính sách TikTok — lớp chung cho 16 chatbot
+# Kiểm duyệt chính sách TikTok — lớp chung cho 17 chatbot
 
 Đây là **lớp kiểm duyệt thứ hai** của skill `tiktok-review`. Lớp thứ nhất là kiểm duyệt sản phẩm đầu vào tại mục 0 của `SKILL.md`, chạy trước khi chọn chatbot. Chỉ khi sản phẩm qua được lớp đầu vào mới chọn chatbot và áp dụng file này trong suốt quá trình viết sheet sản phẩm, ảnh Mai, ba prompt video, caption và chữ trên hình.
 
