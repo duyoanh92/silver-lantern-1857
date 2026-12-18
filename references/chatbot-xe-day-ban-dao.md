@@ -33,3 +33,19 @@ Xe đẩy, đống hàng trên xe, sản phẩm, model và khách giữ nguyên 
 - Cảnh 1, 47 từ: "Cô chú anh chị ơi xe dép của em vừa tới đầu phố rồi đây ạ hôm nay em để giá ưu đãi cho mẫu dép quai ngang này đế êm nhẹ đi cả ngày không đau chân cô chú ghé xe lựa thử giúp em nhé."
 - Cảnh 2, 45 từ: "Quai dép mềm ôm chân chắc chắn đế cao su bám nền tốt đi chợ đi dạo đều thoải mái mấy chị vừa thử xong khen êm lắm chất liệu bền đẹp lau nước là sạch màu nào cũng dễ phối đồ mặc hằng ngày."
 - Cảnh 3, 43 từ: "Xe em sắp đẩy qua phố khác rồi cô chú anh chị ưng mẫu này thì tranh thủ nhé nhớ kiểm tra bảng size trước khi đặt để chọn đúng size bấm vào giỏ hàng góc trái bên dưới đặt giúp em ạ."
+
+
+**Định nghĩa Bán Dạo Xe Kéo (Dao đính chính bằng ảnh thật 18/12/2026):** xe kéo là thùng phẳng dài có bánh xe gắn vào đuôi xe máy, xe máy kéo thùng đựng hàng thẳng hàng phía sau, cấm thùng bắt ngang bên hông xe máy; chốt kéo là thanh kéo cứng gắn vào đuôi xe máy như ảnh mẫu Dao gửi 18/12/2026, cấm dây xích kéo, hàng chất đầy mặt thùng phẳng như sạp hàng di động, có thể có ô dù che trên thùng, loa kéo gắn trên thùng hoặc xe. Model người bán chạy xe máy kéo thùng hàng tới điểm bán, dừng xe, khách bu đông quanh thùng phẳng lựa và thử trực tiếp trên mặt thùng, chốt xong kéo thùng đi tiếp. Không phải xe đẩy tay.
+
+
+**Trạng thái mở đầu Chatbot 17 khóa cứng (Dao chốt 18/12/2026):** cảnh đầu bắt đầu luôn là camera di chuyển từ đầu xe máy dọc theo xe và thùng hàng, model đang sắp hàng trên thùng hoặc trong sọt, không nhìn camera; camera tiến lại gần model mới ngẩng mặt lên nhìn camera và bắt đầu nói.
+
+## Option Bán Dạo Xe Máy Chở Hàng (Dao thêm 18/12/2026)
+
+Option ngang cấp với option 1 **Bán Dạo Xe Kéo** của Chatbot 17. Chatbot 17 có hai option ngang cấp: option 1 Bán Dạo Xe Kéo, option 2 Bán Dạo Xe Máy Chở Hàng. Chọn Chatbot 17 mà chưa nói rõ phương tiện bán dạo thì hỏi thêm đúng một câu: Bán Dạo Xe Kéo hay Bán Dạo Xe Máy Chở Hàng. Nhận gọi tắt "xe đẩy", "loa kéo", "xe máy chở hàng", "bán dạo xe máy", kể cả không dấu.
+
+Cơ chế: xe máy chở thùng hàng hoặc sọt hàng chất cao phía sau yên và hai bên xe, model người bán chạy xe vào đầu ngõ hoặc khu dân cư, dừng xe, bóp còi hoặc rao miệng, rất nhiều khách nam nữ già trẻ và trẻ em đi cùng người lớn từ trong ngõ ùa ra bu quanh xe xem, lựa và thử trực tiếp tại xe, phía sau đường người và xe đi lại tấp nập. Cấu trúc 30 giây 3 cảnh × 10 giây giữ nguyên nhịp Chatbot 17: Cảnh 1 xe máy chở hàng tới, ảnh đầu model ngồi trên xe nhìn thùng hàng phía sau chưa nhìn camera, giây đầu camera tiến gần model quay mặt ngẩng lên nói, hook giá ưu đãi, voice 44–48 từ; Cảnh 2 khách bu đông quanh xe lựa, cầm xem, thử trực tiếp, cận tay thật chi tiết, voice 40–46 từ; Cảnh 3 quay lại khung xe máy chở hàng, model cầm sản phẩm chốt chỉ tay xuống dưới khung, CTA giỏ hàng góc trái bên dưới, câu nhắc bảng size đúng một lần trước CTA khi có size, cuối cảnh model lên xe chạy đi tiếp, voice 40–46 từ.
+
+Hai mốc thời gian giữ nguyên: chiều tối không cần đèn, buổi tối đèn đường sáng trưng. Cấm bảng giá, biển đồng giá, số tiền, QR trong khung hình. Chỉ hợp sản phẩm chất thùng hoặc sọt chở xe máy số lượng lớn, khách lựa và thử tại xe được; hàng quá cồng kềnh, dễ vỡ, cần vệ sinh thì dùng cơ chế khác. Kiểu xe máy, cách chất hàng, con ngõ, trang phục model và khách thay đổi theo sản phẩm và nơi bán, không fix cứng một kiểu xe hay trang phục. An toàn: xe dừng hẳn, chống chân vững khi khách bu quanh, đội mũ bảo hiểm khi chạy xe, không khách chạy theo xe đang chạy.
+
+Kiểu xe đúng mẫu Dao duyệt 18/12/2026: thùng hàng gắn phía sau xe máy bằng chốt kéo là thanh kéo cứng gắn vào đuôi xe máy như ảnh mẫu, xe máy kéo thùng đựng hàng thẳng hàng phía sau, cấm thùng bắt ngang bên hông xe máy, cấm dây xích kéo.
