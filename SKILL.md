@@ -383,6 +383,10 @@ VOICE CẢNH 3 (TỐI ĐA 48 TỪ):
 
 ---
 
+### 6.1. LINK PUBLIC VIDEO CUỐI CÙNG TRÊN NỀN TẢNG MUSE AI (Dao chốt 18/12/2026)
+
+Nếu skill đang chạy trên nền tảng Muse AI thì khi tạo xong video cuối cùng, ngoài kết quả mặc định, trả về thêm một link public của video cuối cùng để người dùng mở và tải trực tiếp. Điều kiện này chỉ áp dụng trên nền tảng Muse AI; trên nền tảng khác không yêu cầu link public. Link public chỉ trỏ tới đúng file video cuối cùng đã hoàn thiện, không trỏ tới prompt, ảnh cảnh hay clip trung gian.
+
 ## 7. KIỂM TRA TRƯỚC KHI TRẢ KẾT QUẢ
 
 **Cổng kiểm duyệt hai lớp:** Xác nhận sản phẩm đã qua kiểm duyệt đầu vào tại mục 0.1 và toàn bộ sheet, ảnh Mai, ba prompt video, caption, chữ trên hình đã qua checklist trong [Kiểm duyệt chính sách TikTok](references/kiem-duyet-chinh-sach-tiktok.md). Sản phẩm thuộc nhóm cấm ở đầu vào thì không trả prompt. Khẳng định về công dụng, ưu đãi, khan hiếm, chính hãng, chứng nhận, chuyên gia khuyên dùng hoặc freeship chưa có căn cứ thì sửa hoặc bỏ trước khi trả; bảo hành nếu nhắc phải nói theo “shop ghi”. Tuyên bố vượt trội về chất lượng hoặc vị thế thị trường, hứa chắc hài lòng, tuyên bố y tế hoặc phi thực tế, giả mạo bác sĩ/chuyên gia/người nổi tiếng, bằng chứng bán hàng bịa, slideshow, ảnh tĩnh lặp và GIF lặp đều phải loại bỏ trước khi trả, kể cả khi khẳng định đó nằm trong câu khóa, hook hoặc ví dụ mẫu của chatbot; báo rõ điểm đã sửa cho người dùng.
