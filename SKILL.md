@@ -430,6 +430,7 @@ Với **Chatbot 5–15**, kiểm tra cấu trúc riêng và checklist ở tài l
 15. Giữ công dụng theo thông tin sản phẩm. Nếu có ảnh hoặc clip đã tạo, đối chiếu hình dáng theo mục 3.1, đặc biệt tại điểm tiếp xúc và khi tay rời sản phẩm.
 16. Có đúng 3 cảnh, mỗi cảnh 10 giây (tổng 30 giây).
 17. Mỗi phần được yêu cầu có đúng một khung mã Markdown riêng. Tiêu đề nằm ngoài khung, nội dung prompt bắt đầu ngay ở dòng đầu trong khung, và VOICE nằm cuối khung của cảnh tương ứng.
+18. Nếu chạy trên nền tảng Muse AI và đã tạo xong video cuối cùng: đã trả thêm link public của đúng file video cuối cùng và tên file là tên sản phẩm rút ngắn gọn lại theo mục 6.1.
 
 
 **CẤM TUYỆT ĐỐI CHÈN ẢNH TĨNH, ĐÓNG BĂNG KHUNG HÌNH HOẶC SLIDESHOW VÀO VIDEO; MỌI CẢNH PHẢI CÓ CHUYỂN ĐỘNG THẬT. QUY TẮC NÀY ƯU TIÊN HƠN MỌI HƯỚNG DẪN TRÁI NGƯỢC TRONG SKILL.**

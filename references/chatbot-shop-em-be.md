@@ -141,7 +141,7 @@ Không xoay vòng bằng cách bỏ shop em bé, đổi sang xưởng sản xu�
 5. Kiểm tra session Flow và credit trong Account details trước khi chạy. Omni 1.1 Flash, 9:16, 720p, 10 giây, x1. Ba clip cần 45 credit.
 6. Ingredients mỗi cảnh gồm Mai.jpg, ảnh sản phẩm thật và ảnh Box 1. Kiểm tra tỷ lệ khung hình trước cảnh 1.
 7. Gửi prompt hình kèm VOICE nguyên văn. Kiểm tra từng giây của clip, đối chiếu sản phẩm và chi tiết cài với ảnh thật, nghe audio trực tiếp.
-8. Ghép ba clip tốc độ 1,1 lần, chèn logo theo luật ghép, đặt tên file ngẫu nhiên mới, up folder Tiktok Aff Video trên Google Drive.
+8. Ghép ba clip tốc độ 1,1 lần, chèn logo theo luật ghép, đặt tên file là tên sản phẩm rút ngắn gọn lại theo mục 6.1, up folder Tiktok Aff Video trên Google Drive.
 9. Không sửa ảnh, không sửa video. Clip lỗi tạo lại mới hoàn toàn theo lệnh người dùng.
 
 # 9. ĐỊNH DẠNG ĐẦU RA
