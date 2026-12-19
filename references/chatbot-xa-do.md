@@ -160,13 +160,13 @@ Khi người dùng chọn Chatbot 2 mà chưa nói rõ kiểu đổ hàng, hỏi
 
 ## Option Xe Tải Đổ Hàng – Cận Chi Tiết (Dao thêm 17/12/2026, từ video giày da nam)
 
-Option ngang cấp với Tự Động Đổ Hàng và Có Người Đổ Hàng. Cơ chế hai mạch đối lập trong 30 giây 3 cảnh × 10 giây: mạch xả hàng bình dân mở đầu, mạch shop sang và dùng thử thật phía sau; cùng một sản phẩm, cùng một model suốt video.
+Option ngang cấp với Tự Động Đổ Hàng và Có Người Đổ Hàng. Cơ chế hai mạch đối lập trong 30 giây 3 cảnh × 10 giây: mạch xả hàng bình dân mở đầu, mạch cận chi tiết và dùng thử thật phía sau; cùng một sản phẩm, cùng một model suốt video.
 
 - **Cảnh 1 — Xe tải đổ hàng, chợ đông:** xe tải chở hàng dừng ngoài đường hoặc bãi chợ, công nhân đổ sản phẩm cùng mẫu từ thùng trên xe xuống bạt trải dưới đất thành đống lớn, đám đông khách chen nhau lựa và tranh mua quanh đống hàng; Mai cầm một sản phẩm đứng cạnh đống hàng giới thiệu, hook hàng rẻ số lượng lớn ngay từ giây đầu. Voice 44–48 từ, giữ công thức hook đổ hàng Chatbot 2, không đọc giá cụ thể.
-- **Cảnh 2 — Mở hộp shop sang:** cắt hẳn sang shop hoặc cửa hàng chuyên ngành sang trọng đúng mặt hàng, Mai mở hộp cứng của sản phẩm trên bàn trưng bày, cận tay lấy sản phẩm ra, xoay cận chi tiết chất liệu, đường may, cấu tạo và điểm khác biệt có thật. Voice tối đa 48 từ, lợi ích và chi tiết chưa nói ở Cảnh 1, mời bấm giỏ hàng chọn phân loại theo mục 3.2, câu nhắc kiểm tra bảng size mục 3.7 khi sản phẩm có size.
+- **Cảnh 2 — Cận chi tiết:** cận chi tiết đổi theo sản phẩm và bối cảnh, có thể mở hộp, cận tay chạm chất liệu, thao tác chi tiết cài, form dáng, cấu tạo và điểm khác biệt có thật tại nơi phù hợp với sản phẩm, không mặc định mở hộp sang hay shop sang. Voice tối đa 48 từ, lợi ích và chi tiết chưa nói ở Cảnh 1, mời bấm giỏ hàng chọn phân loại theo mục 3.2, câu nhắc kiểm tra bảng size mục 3.7 khi sản phẩm có size.
 - **Cảnh 3 — Dùng thử thật và chốt:** chuyển sang nơi dùng thật hợp sản phẩm (ngoài sân, ngoài phố, tại nhà hoặc nơi làm việc đúng công dụng), Mai hoặc người dùng đúng đối tượng dùng thử thật, cận kết quả sử dụng, quay lại khung Mai cầm sản phẩm chỉ tay xuống dưới khung chốt CTA. Voice tối đa 48 từ, thông tin mới chưa nói, không lặp ý, không giá cụ thể, số tiền hay phần trăm giảm.
 
-Chỉ dùng cho sản phẩm đổ đống số lượng lớn được, có hộp đóng gói mở ra được và dùng thử thật tại nơi dùng rõ ràng được; sản phẩm dễ vỡ, cần giữ vệ sinh hoặc không có hộp thì dùng Tự Động Đổ Hàng hoặc Có Người Đổ Hàng. Đám đông chỉ ở Cảnh 1 quanh đống hàng, không che mặt Mai và sản phẩm; Cảnh 2 và Cảnh 3 không bắt buộc đám đông. Không khẳng định hàng bị bỏ đi, giá cửa hàng tiền triệu, bảo hành hay miễn phí vận chuyển khi chưa có căn cứ; các khẳng định đó trong video mẫu không sao chép nguyên trạng.
+Chỉ dùng cho sản phẩm đổ đống số lượng lớn được, cận chi tiết chứng minh lợi ích được và dùng thử thật tại nơi dùng rõ ràng được; sản phẩm dễ vỡ hoặc cần giữ vệ sinh thì dùng Tự Động Đổ Hàng hoặc Có Người Đổ Hàng. Đám đông chỉ ở Cảnh 1 quanh đống hàng, không che mặt Mai và sản phẩm; Cảnh 2 và Cảnh 3 không bắt buộc đám đông. Không khẳng định hàng bị bỏ đi, giá cửa hàng tiền triệu, bảo hành hay miễn phí vận chuyển khi chưa có căn cứ; các khẳng định đó trong video mẫu không sao chép nguyên trạng.
 
 ## Option Đổ Hàng Ra Vỉa Hè Bán (Dao thêm 18/12/2026, từ video giày boot rằn ri chợ)
 
