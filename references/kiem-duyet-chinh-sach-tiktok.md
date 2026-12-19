@@ -82,3 +82,5 @@ Các ngoại lệ dưới đây nằm trong tài liệu của từng chatbot và
 - Không có chữ, phụ đề, đồ họa, logo, watermark hoặc biểu tượng tự tạo; nhãn thật được giữ đúng.
 - Mọi cảnh có chuyển động thật, không slideshow, ảnh tĩnh lặp hoặc GIF lặp; hành động khớp VOICE và không dựng chức năng hoặc kết quả không có thật.
 - Ngoại lệ riêng của chatbot đã chọn không phá sáu nhóm chung; điểm nào phải sửa câu khóa hoặc hook vì thiếu căn cứ đã được báo rõ cho người dùng.
+- Chatbot 16 Shipper Đâm Tường Giao Hàng: chướng ngại và phương tiện đổi theo bối cảnh, hài phi lý, không ai bị thương, không khuyến khích phá hoại hoặc hành vi nguy hiểm thật.
+- Chatbot 17 Xe Đẩy Bán Dạo Loa Kéo: cấm bảng giá, biển đồng giá, số tiền và mã QR thanh toán trong khung hình; xe dừng hẳn khi khách bu quanh.
