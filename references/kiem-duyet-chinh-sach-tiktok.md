@@ -57,7 +57,7 @@ Thứ tự ưu tiên: **kiểm duyệt đầu vào → kiểm duyệt chính sá
 Các ngoại lệ dưới đây nằm trong tài liệu của từng chatbot và chỉ áp dụng sau khi đã qua sáu nhóm chung:
 
 - **Chatbot 1:** giá tốt và hướng dẫn chọn phân loại ở Cảnh 2 theo mục 3.2 của `SKILL.md`; không giá cụ thể. Cụm “shop ghi” chỉ được dùng khi nhắc bảo hành theo đúng thông tin shop ghi, là ngoại lệ duy nhất cho quy định không dẫn nguồn “shop ghi/shop nói” trong VOICE của chatbot này.
-- **Chatbot 2:** hook đổ hàng và các ý rẻ, không ai lấy, đem đổ đi chỉ dùng khi có căn cứ; không bịa tính năng, công dụng hoặc ưu đãi để giữ hook.
+- **Chatbot 2:** hook đổ hàng chỉ nhấn giá ưu đãi, số lượng lớn và lợi ích sản phẩm; không bịa tính năng, công dụng hoặc ưu đãi để giữ hook.
 - **Chatbot 3:** hai option Vấn Đề Trước – Sản Phẩm Sau và Demo Trước – Kết Quả Sau; option demo phải dùng thật và khoe kết quả thật tại nơi dùng.
 - **Chatbot 4:** chính hãng, thương hiệu sản xuất, vừa mở bán và giá ưu đãi chỉ dùng khi đã xác nhận; bao bì hoặc logo rõ không tự chứng minh chính hãng.
 - **Chatbot 5:** vai chuyên phân phối hoặc xuất xưởng, freeship, bảo hành theo “shop ghi”, chê hàng trôi nổi và hàng nhái chỉ dùng khi có căn cứ; không giá cụ thể.
