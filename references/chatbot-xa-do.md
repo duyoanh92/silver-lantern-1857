@@ -173,6 +173,26 @@ Chỉ dùng cho sản phẩm đổ đống số lượng lớn được, cận c
 Option ngang cấp với Tự Động Đổ Hàng, Có Người Đổ Hàng và Xe Tải Đổ Hàng – Cận Chi Tiết. Cơ chế ở nguyên đống hàng vỉa hè cả video trong 30 giây 3 cảnh × 10 giây, không chuyển quầy đông, không chuyển shop sang: đống hàng đổ trên bạt và đám đông khách lựa trực tiếp làm bằng chứng rẻ và đông người mua, model là người bán ngồi hoặc đứng ngay trong đống hàng giới thiệu, khối giữa người dùng thật dùng sản phẩm ngay tại đống hàng chứng minh công dụng, quay lại đống hàng chốt.
 
 - **Cảnh 1 — Đổ hàng ra vỉa hè, khách tranh lựa:** người đổ hàng đổ sản phẩm cùng mẫu từ thùng xuống bạt trải trên vỉa hè hoặc mặt bằng bán hàng ngoài trời đúng ngành hàng, khách ngồi hoặc đứng quanh đống hàng lựa, sờ, thử trực tiếp, model người bán ở ngay trong đống hàng cầm sản phẩm giới thiệu, hook giá ưu đãi ngay giây đầu, voice 44–48 từ; voice không cần nói đổ ra vỉa hè, chỉ nhấn giá ưu đãi, số lượng lớn và lợi ích sản phẩm. **Trạng thái mở đầu khóa cứng (Dao chốt 18/12/2026, góc camera Dao chốt 20/12/2026):** khung hình ban đầu luôn là góc rộng từ trên cao vừa, nhìn thấy hết sạp hàng: toàn bộ tấm bạt và đống hàng nằm trọn trong khung, mép bạt và mép đống hàng không bị cắt mất, model người bán ngồi sau hoặc trong đống hàng, khách ngồi và đứng hai bên đống hàng lựa hàng, đường phố và hàng quán ở hậu cảnh; ảnh ban đầu model nhìn xuống đống hàng đang được đổ ra, chưa nhìn camera; trong video, ngay giây đầu tiên camera từ góc rộng từ từ tiến về phía model, chuyển động chậm rãi đều, không lao vụt tới, không zoom nhanh; model giữ nguyên vị trí và tư thế ngồi sau đống hàng suốt Cảnh 1, không rời ghế, không đứng lên, không quỳ xuống, không chồm người về phía camera, chỉ ngẩng mặt lên nhìn camera và bắt đầu nói, cầm sản phẩm trước ngực không đưa sát ống kính; chỉ camera di chuyển, model không di chuyển về phía camera; nhịp riêng của option này thắng nhịp Cảnh 1 chung của Chatbot 2, phần còn lại của video giữ khung gần hơn quanh model, đống hàng và người dùng thử, không quay lại góc rộng toàn sạp.
+- **Prompt ảnh khung đầu mẫu (Dao chốt 20/12/2026, dùng nguyên văn, chỉ thay [SẢN PHẨM], [TRANG PHỤC] và [MỐC THỜI GIAN]):** đính kèm ảnh nhận diện Mai nguyên file và một ảnh sản phẩm thật; khi tạo ảnh test không có ảnh sản phẩm thật thì bỏ câu đính kèm sản phẩm và ghi rõ mẫu, màu đồng nhất của đống hàng.
+
+```text
+Tạo mới hoàn toàn một ảnh dọc 9:16, STRICT ASPECT RATIO LOCK vertical portrait, phong cách ảnh điện thoại đời thường, khung hình đầu tiên của video
+Ảnh đính kèm thứ nhất là ảnh nhận diện cô gái người bán, giữ đúng gương mặt và nhận diện của cô
+Ảnh đính kèm thứ hai là ảnh sản phẩm thật, giữ đúng mẫu và màu sản phẩm
+Góc camera rộng từ trên cao vừa, nhìn thấy hết sạp hàng
+Toàn bộ tấm bạt và đống hàng nằm trọn trong khung hình, mép bạt và mép đống hàng không bị cắt mất
+Tấm bạt lớn chiếm nửa dưới khung hình, đống [SẢN PHẨM] cùng một mẫu, cùng một màu đồng nhất xếp thành đống dài dọc trung tâm bạt, từ tiền cảnh kéo dài tới chỗ cô gái người bán ngồi
+[MỐC THỜI GIAN: chiều tối trời còn sáng mờ cuối ngày không cần đèn, hoặc buổi tối trời tối hẳn đèn đường sáng trưng chiếu rõ sạp hàng và mọi người]
+Một người đang đổ thêm [SẢN PHẨM] từ thùng carton xuống đống hàng trên bạt
+Cô gái người bán mặc [TRANG PHỤC], tóc đen dài buộc đuôi ngựa, ngồi ghế nhựa thấp sau đống hàng ở khoảng một phần ba trên của khung hình
+Cô gái giữ nguyên vị trí và tư thế ngồi, nhìn xuống đống hàng đang được đổ ra, chưa nhìn camera
+Khách nam nữ, già trẻ và trẻ em đi cùng người lớn ngồi và đứng hai bên đống hàng xem, sờ và lựa hàng, không ai che mặt cô gái và không ai che đống hàng
+Xung quanh có nhiều hàng quán và sạp hàng khác, phía sau đường phố tấp nập người đi lại
+Ánh sáng rõ mặt người và rõ sản phẩm, màu sắc tự nhiên
+Không bảng giá, không biển đồng giá, không số tiền, không mã QR
+Không chữ chèn lên hình, không phụ đề, không logo mới, không watermark, không biểu tượng lượt xem
+```
+
 - **Cảnh 2 — Người dùng thật dùng sản phẩm:** người dùng thật đúng đối tượng dùng sản phẩm thật ngay tại đống hàng vỉa hè, thao tác đúng công dụng của sản phẩm, xen cận tay thật chạm chất liệu và chi tiết sản phẩm, khách xung quanh đứng xem và lựa hàng, mỗi nhịp chứng minh đúng một lợi ích có căn cứ, voice 40–46 từ.
 - **Cảnh 3 — Quay lại đống hàng chốt:** khung gần quanh model và đống hàng như phần sau Cảnh 1, không quay lại góc rộng toàn sạp, đổ thêm thùng hàng hậu cảnh, khách vẫn lựa, model cầm sản phẩm đưa sát camera chốt, chỉ tay xuống dưới khung, CTA giỏ hàng góc trái bên dưới, cười giữ 2–3 giây cuối, voice 40–46 từ. Sản phẩm có size hoặc phân loại kích cỡ phải chọn thì voice đọc đúng một lần câu "Nhớ kiểm tra bảng size trước khi đặt để chọn đúng size." ở Cảnh 3 ngay trước CTA, tính vào giới hạn từ của cảnh, không liệt kê từng size.
 
