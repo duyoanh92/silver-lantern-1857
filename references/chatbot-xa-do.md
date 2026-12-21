@@ -172,11 +172,11 @@ Chỉ dùng cho sản phẩm đổ đống số lượng lớn được, cận c
 
 Option ngang cấp với Tự Động Đổ Hàng, Có Người Đổ Hàng và Xe Tải Đổ Hàng – Cận Chi Tiết. Cơ chế khóa cứng: sạp hàng mặt đất liền khối với model ở nguyên sạp vỉa hè cả video 30 giây 3 cảnh × 10 giây, khách lựa trực tiếp quanh hàng là nhân vật chính thứ hai, khối giữa chứng minh sản phẩm ngay tại sạp, đổ thêm hàng hoặc đóng gói diễn ra song song làm bằng chứng số lượng, camera nhịp rộng → gần → thao tác → rộng → gần chốt, model nói thẳng camera cầm sản phẩm trên tay, hook giá ưu đãi ngay giây đầu. Bề mặt đổi theo sản phẩm: cách xếp hàng, màu sắc, bao chứa đổ hàng, vị trí và tư thế model, thao tác khách, thao tác chứng minh, cách cầm sản phẩm chốt, thời điểm chiều tối hay buổi tối.
 
-**Bước suy luận bố trí từ bản chất sản phẩm (bắt buộc trước khi viết prompt, Dao chốt 21/12/2026):** khóa câu hỏi, đáp án tự suy theo từng sản phẩm. Trả lời 5 câu: (1) sản phẩm to nhỏ, nặng nhẹ thế nào, cầm một tay được, hai tay hay không cầm được; (2) hàng mềm gấp được, hàng cứng xếp chồng và bới lựa được, hay hàng nặng cồng kềnh xếp dãy một lớp trên mặt đất; (3) khách xem hàng bằng thao tác nào; (4) người dùng thật dùng sản phẩm bằng thao tác nào ngay tại sạp; (5) model ở vị trí nào thì hàng chạm sát người và nhìn rõ mặt. Từ 5 đáp án suy ra cách xếp hàng, vị trí model, vị trí và thao tác của khách, thao tác Cảnh 2 và cách chốt Cảnh 3. Ví dụ ba cực: áo thun mềm nhẹ gấp chồng phân loại màu thành dãy, khách ngồi xổm lật chồng, người dùng mặc thử quay vòng, model ngồi đầu dãy cầm áo chốt; thùng nhựa cứng nhẹ xếp chồng và dãy, khách cầm lên mở nắp xem, model ngồi cạnh bên chồng thùng; máy nổ nặng cồng kềnh xếp dãy một lớp trên mặt đất, khách đứng cạnh sờ thân máy xem bảng điều khiển, người dùng giật nổ máy tại chỗ, model đứng cạnh bên dãy máy tay vịn thân máy chốt.
+**Bước suy luận bố trí từ bản chất sản phẩm (bắt buộc trước khi viết prompt, Dao chốt 21/12/2026):** khóa câu hỏi, đáp án tự suy theo từng sản phẩm. Trả lời 5 câu: (1) sản phẩm to nhỏ, nặng nhẹ thế nào, cầm một tay được, hai tay hay không cầm được; (2) hàng mềm gấp được, hàng cứng xếp chồng và bới lựa được, hàng dễ vỡ xếp chồng cẩn thận từng chồng, hàng sắc nhọn xếp dãy cùng chiều lưỡi quay một hướng, hay hàng nặng cồng kềnh xếp dãy một lớp trên mặt đất; (3) khách xem hàng bằng thao tác nào; (4) người dùng thật dùng sản phẩm bằng thao tác nào ngay tại sạp; (5) model ở vị trí nào thì hàng chạm sát người và nhìn rõ mặt. Từ 5 đáp án suy ra cách xếp hàng, vị trí model, vị trí và thao tác của khách, thao tác Cảnh 2 và cách chốt Cảnh 3. Ví dụ ba cực: áo thun mềm nhẹ gấp chồng phân loại màu thành dãy, khách ngồi xổm lật chồng, người dùng mặc thử quay vòng, model ngồi đầu dãy cầm áo chốt; thùng nhựa cứng nhẹ xếp chồng và dãy, khách cầm lên mở nắp xem, model ngồi cạnh bên chồng thùng; máy nổ nặng cồng kềnh xếp dãy một lớp trên mặt đất, khách đứng cạnh sờ thân máy xem bảng điều khiển, người dùng giật nổ máy tại chỗ, model đứng cạnh bên dãy máy tay vịn thân máy chốt.
 
 **Xây sạp hàng ban đầu:** bạt chữ nhật dài trải sát mặt đất dọc mép đường chợ, một phần trên vỉa hè lát gạch, một phần tràn mép lòng đường, sát mặt tiền hàng quán một bên, mở ra phía đường một bên cho khách ngồi xổm lựa. Mặt bạt thấp hơn mặt ghế model ngồi, tiền cảnh thấy chân ghế, mép bạt và mặt đất. Sạp gọn một dải dọc mép đường, lối đi bộ còn trống dọc mặt tiền, lòng đường xe máy chạy qua được, hàng quán sáng đèn hai bên và phía đối diện. Model và sạp hàng một khối liền nhau cả ba cảnh, hàng chạm sát người model, cùng một mặt đất, vị trí model đổi theo sản phẩm: ngồi giữa hàng, ngồi cạnh bên, ngồi đầu dãy hàng, đứng cạnh bên, ngồi trên hàng. Mô tả trạng thái đúng bằng câu khẳng định rõ vị trí, quan hệ không gian, độ cao và điểm chạm; prompt viết toàn mô tả khẳng định trạng thái đúng.
 
-**Bố trí sản phẩm ban đầu theo bản chất:** hàng mềm gấp được gấp thành từng chồng vuông vức phân loại theo màu, các chồng xếp thành dãy dài dọc bạt, mặt hàng thấp đều, vùng khách đã bới hàng xòe thành đống mềm thấp quanh chỗ khách ngồi, chồng hàng để trên đùi model lúc chốt khi sản phẩm nhẹ cầm được. Hàng cứng nhẹ bới lựa được chất thành đống thấp phủ kín bạt, nhiều màu lẫn nhau, sản phẩm nằm đủ hướng tự nhiên như hàng vừa đổ ra, khách bới tìm màu và size. Hàng nặng cồng kềnh xếp dãy một lớp trên mặt đất, mỗi chiếc một vị trí riêng, model đứng hoặc ngồi cạnh bên dãy hàng. Màu sắc theo hàng thật, nhiều màu cùng lúc; sản phẩm chỉ có một màu thì hàng một màu. Hàng phủ kín bạt chạm sát ghế model và chân khách, số lượng lớn tự làm bằng chứng rẻ và đông người mua. Đổ thêm hàng bằng bao chứa đúng bản chất hàng: túi nilon lớn với hàng nhẹ, bê thêm từng chiếc với hàng nặng, tung từng chiếc lên đống với hàng mềm nhẹ.
+**Bố trí sản phẩm ban đầu theo bản chất:** hàng mềm gấp được gấp thành từng chồng vuông vức phân loại theo màu, các chồng xếp thành dãy dài dọc bạt, mặt hàng thấp đều, vùng khách đã bới hàng xòe thành đống mềm thấp quanh chỗ khách ngồi, chồng hàng để trên đùi model lúc chốt khi sản phẩm nhẹ cầm được. Hàng cứng nhẹ bới lựa được chất thành đống thấp phủ kín bạt, nhiều màu lẫn nhau, sản phẩm nằm đủ hướng tự nhiên như hàng vừa đổ ra, khách bới tìm màu và size. Hàng dễ vỡ như bát đĩa sành sứ, ly thủy tinh, đồ gốm xếp thành từng chồng ngay ngắn trên bạt, mỗi chồng cùng mẫu xếp chồng lên nhau, các chồng xếp thành dãy phủ kín bạt, người phụ bê từng chồng bằng hai tay đặt xuống bạt, khách cầm từng chiếc lên ngắm soi kiểm tra miệng và đáy. Hàng sắc nhọn như liềm, dao, kéo, cưa xếp thành dãy ngay ngắn cùng chiều trên bạt, mọi lưỡi quay về một phía trong dãy, cán quay ra phía khách cầm, mỗi chiếc một vị trí riêng sát nhau thành hàng, người phụ bê từng bó đã buộc cán đặt xuống dãy, khách cầm cán nhấc từng chiếc lên xem lưỡi. Hàng nặng cồng kềnh xếp dãy một lớp trên mặt đất, mỗi chiếc một vị trí riêng, model đứng hoặc ngồi cạnh bên dãy hàng. Màu sắc theo hàng thật, nhiều màu cùng lúc; sản phẩm chỉ có một màu thì hàng một màu. Hàng phủ kín bạt chạm sát ghế model và chân khách, số lượng lớn tự làm bằng chứng rẻ và đông người mua. Thêm hàng bằng cách đúng bản chất hàng: túi nilon lớn đổ xuống với hàng nhẹ bền, bê thêm từng chiếc với hàng nặng, tung từng chiếc lên đống với hàng mềm nhẹ, bê từng chồng hai tay đặt xuống với hàng dễ vỡ, bê từng bó buộc cán đặt xuống với hàng sắc nhọn.
 
 **Khách xem hàng:** khách đúng đối tượng sản phẩm ngồi xổm sát hai bên bạt cùng mặt đất với hàng, tay cầm sản phẩm lên xem đúng thao tác của sản phẩm, mặt khách rõ nét, khách gần hàng ngang khoảng cách model, lựa liên tục cả ba cảnh, không nhìn camera. Người phụ đổ thêm hàng đầu và cuối video, đóng gói cho khách hậu cảnh, có thể kiêm người dùng thử.
 
@@ -184,15 +184,16 @@ Option ngang cấp với Tự Động Đổ Hàng, Có Người Đổ Hàng và 
 ```text
 Mặt bạt phủ kín sản phẩm liền mạch quanh model và khách
 Trên mặt bạt chỉ có sản phẩm xếp sát nhau và tay người cầm sản phẩm lên xem
-Hàng xếp thành khối liền mạch từ mép dưới tiền cảnh kéo tới sau lưng model, mọi khoảng giữa các chồng và dãy hàng đều có sản phẩm lấp kín, bề mặt hàng ở mọi điểm đều là sản phẩm
+Hàng trải thành lớp thấp liền mạch từ mép dưới tiền cảnh kéo tới sau lưng model, mặt hàng cao ngang mắt cá chân người ngồi xổm, thấp hơn mặt ghế model ngồi, mọi khoảng giữa các chồng và dãy hàng đều có sản phẩm lấp kín, bề mặt hàng ở mọi điểm đều là sản phẩm
 Bốn góc khung hình đều là sản phẩm, tay khách, thân khách và mặt vỉa hè
 Hậu cảnh phía trên vai model là mái hiên, bóng cây, đèn đường và ánh đèn hàng quán ở phía xa mờ thành vệt sáng loang màu, mặt tiền hàng quán nằm ngoài vùng nét
 Toàn bộ khung hình chỉ gồm model, khách, hàng trên bạt và đường phố phía sau
 ```
 
 - **Cảnh 1 — Mở sạp, model giới thiệu:** khung đầu tiên góc rộng từ trên cao vừa thấy hết sạp hàng, toàn bộ bạt và hàng trọn khung, mép bạt và mép hàng không bị cắt, model trong hàng hoặc đầu dãy hàng nhìn xuống hàng đang được đổ ra, chưa nhìn camera, người phụ đổ thêm hàng, khách hai bên lựa hàng, hook bằng cảnh đông khách và hàng đang đổ ngay giây đầu. Ngay giây đầu camera từ góc rộng từ từ tiến về phía model, chậm rãi đều, model giữ nguyên vị trí trong sạp suốt Cảnh 1, ngẩng mặt cầm sản phẩm giơ trước ngực nói thẳng camera, tay chỉ vào sản phẩm, khách hai bên vẫn bới lựa, voice 44–48 từ nhấn giá ưu đãi, số lượng lớn và lợi ích sản phẩm, voice không cần nói đổ ra vỉa hè. Nhịp riêng của option này thắng nhịp Cảnh 1 chung của Chatbot 2.
-- **Prompt ảnh khung đầu mẫu (Dao chốt 20/12/2026, viết lại chính xác 21/12/2026, dùng nguyên văn, chỉ thay [SẢN PHẨM], [BỐ TRÍ HÀNG], [VỊ TRÍ MODEL], [THAO TÁC KHÁCH], [TRANG PHỤC] và [MỐC THỜI GIAN] theo bước suy luận bố trí):** đính kèm ảnh nhận diện Mai nguyên file và một ảnh sản phẩm thật; khi tạo ảnh test không có ảnh sản phẩm thật thì bỏ câu đính kèm sản phẩm và ghi rõ mẫu, màu sắc của hàng theo hàng thật.
+- **Prompt ảnh khung đầu mẫu (Dao chốt 20/12/2026, viết lại chính xác 21/12/2026):** năm bản nguyên văn theo năm nhóm bản chất sản phẩm, chọn đúng một bản theo bước suy luận bố trí, chỉ thay [SẢN PHẨM], [TRANG PHỤC] và [MỐC THỜI GIAN], giữ nguyên mọi dòng còn lại. Đính kèm ảnh nhận diện Mai nguyên file và một ảnh sản phẩm thật; khi tạo ảnh test không có ảnh sản phẩm thật thì bỏ câu đính kèm sản phẩm và ghi rõ mẫu, màu sắc của hàng theo hàng thật.
 
+**Bản 1 — hàng mềm gấp được (áo quần, tất, khăn, chăn mỏng):**
 ```text
 Tạo mới hoàn toàn một ảnh dọc 9:16, STRICT ASPECT RATIO LOCK vertical portrait, phong cách ảnh điện thoại đời thường, khung hình đầu tiên của video
 Ảnh đính kèm thứ nhất là ảnh nhận diện cô gái người bán, giữ đúng gương mặt và nhận diện của cô
@@ -200,15 +201,107 @@ Tạo mới hoàn toàn một ảnh dọc 9:16, STRICT ASPECT RATIO LOCK vertica
 Góc camera rộng từ trên cao vừa, nhìn thấy hết sạp hàng
 Toàn bộ tấm bạt và hàng nằm trọn trong khung hình, mép bạt và mép hàng nguyên vẹn trong khung
 Tấm bạt chữ nhật dài trải sát mặt đất dọc mép đường chợ, một phần trên vỉa hè lát gạch, một phần tràn mép lòng đường, sát mặt tiền hàng quán một bên, lối đi bộ còn trống dọc mặt tiền, lòng đường xe máy chạy qua được
-[BỐ TRÍ HÀNG: hàng mềm gấp được ghi gấp thành từng chồng vuông vức phân loại theo màu xếp thành dãy dài dọc bạt, mặt hàng thấp đều, vùng khách bới hàng xòe thành đống mềm thấp; hàng cứng nhẹ ghi chất thành đống thấp phủ kín bạt, nhiều màu lẫn nhau, sản phẩm nằm đủ hướng tự nhiên; hàng nặng cồng kềnh ghi xếp dãy một lớp trên mặt đất, mỗi chiếc một vị trí riêng]
+[SẢN PHẨM] gấp thành từng chồng vuông vức phân loại theo màu, các chồng xếp thành dãy dài dọc bạt, mặt hàng thấp đều cao ngang mắt cá chân người ngồi xổm, vùng khách bới hàng xòe thành đống mềm thấp quanh chỗ khách ngồi
 Mặt bạt thấp hơn mặt ghế cô gái ngồi, tiền cảnh thấy chân ghế, mép bạt và mặt đất, hàng chạm sát ghế cô gái và chân khách
 [MỐC THỜI GIAN: chiều tối trời còn sáng mờ cuối ngày không cần đèn, hoặc buổi tối trời tối hẳn đèn đường và đèn hàng quán sáng trưng chiếu rõ sạp hàng và mọi người]
-Một người phụ đang đổ thêm [SẢN PHẨM] từ túi nilon lớn xuống hàng trên bạt, hàng nặng ghi bê thêm từng chiếc đặt vào dãy hàng
-Cô gái người bán mặc [TRANG PHỤC], [VỊ TRÍ MODEL: ngồi ghế nhựa thấp ngay trong hàng, hoặc ngồi đầu dãy hàng, hoặc đứng cạnh bên dãy hàng], hàng bao quanh chạm sát người, nhìn xuống hàng đang được đổ ra, chưa nhìn camera
-Khách đúng đối tượng sản phẩm ngồi xổm sát hai bên bạt cùng mặt đất với hàng, [THAO TÁC KHÁCH: tay cầm sản phẩm lên xem đúng thao tác của sản phẩm], mặt khách rõ nét, khách gần hàng ngang khoảng cách cô gái
+Một người phụ đứng ở đầu dãy hàng đổ thêm [SẢN PHẨM] từ túi nilon lớn xuống dãy hàng trên bạt, toàn thân người phụ nằm trọn trong khung hình
+Cô gái người bán mặc [TRANG PHỤC], ngồi ghế nhựa thấp ở đầu dãy hàng, hàng bao quanh hai bên và trước mặt chạm sát ghế, nhìn xuống hàng đang được đổ ra, chưa nhìn camera
+Ba khách ngồi xổm dọc mép bạt phía lòng đường, hai khách ngồi xổm dọc mép bạt phía mặt tiền, mỗi khách tay lật một chồng hàng, cầm sản phẩm lên xem, mặt khách rõ nét, khách gần hàng ngang khoảng cách cô gái
 Mặt bạt phủ kín sản phẩm liền mạch quanh cô gái và khách
 Trên mặt bạt chỉ có sản phẩm xếp sát nhau và tay người cầm sản phẩm lên xem
-Hàng xếp thành khối liền mạch từ mép dưới tiền cảnh kéo tới sau lưng cô gái, mọi khoảng giữa các chồng và dãy hàng đều có sản phẩm lấp kín, bề mặt hàng ở mọi điểm đều là sản phẩm
+Hàng trải thành lớp thấp liền mạch từ mép dưới tiền cảnh kéo tới sau lưng cô gái, mặt hàng cao ngang mắt cá chân người ngồi xổm, thấp hơn mặt ghế cô gái ngồi, mọi khoảng giữa các chồng hàng đều có sản phẩm lấp kín, bề mặt hàng ở mọi điểm đều là sản phẩm
+Bốn góc khung hình đều là sản phẩm, tay khách, thân khách và mặt vỉa hè
+Hậu cảnh phía trên vai cô gái là mái hiên, bóng cây, đèn đường và ánh đèn hàng quán ở phía xa mờ thành vệt sáng loang màu, mặt tiền hàng quán nằm ngoài vùng nét
+Toàn bộ khung hình chỉ gồm cô gái, khách, hàng trên bạt và đường phố phía sau
+Ánh sáng rõ mặt người và rõ sản phẩm, màu sắc tự nhiên
+```
+
+**Bản 2 — hàng cứng nhẹ bới lựa được (dép, giày, mũ, túi, đồ nhựa nhẹ):**
+```text
+Tạo mới hoàn toàn một ảnh dọc 9:16, STRICT ASPECT RATIO LOCK vertical portrait, phong cách ảnh điện thoại đời thường, khung hình đầu tiên của video
+Ảnh đính kèm thứ nhất là ảnh nhận diện cô gái người bán, giữ đúng gương mặt và nhận diện của cô
+Ảnh đính kèm thứ hai là ảnh sản phẩm thật, giữ đúng mẫu và màu sản phẩm
+Góc camera rộng từ trên cao vừa, nhìn thấy hết sạp hàng
+Toàn bộ tấm bạt và hàng nằm trọn trong khung hình, mép bạt và mép hàng nguyên vẹn trong khung
+Tấm bạt chữ nhật dài trải sát mặt đất dọc mép đường chợ, một phần trên vỉa hè lát gạch, một phần tràn mép lòng đường, sát mặt tiền hàng quán một bên, lối đi bộ còn trống dọc mặt tiền, lòng đường xe máy chạy qua được
+[SẢN PHẨM] chất thành đống thấp phủ kín bạt, nhiều màu lẫn nhau, sản phẩm nằm đủ hướng tự nhiên như hàng vừa đổ ra, mặt đống hàng cao ngang mắt cá chân người ngồi xổm, thấp hơn mặt ghế cô gái ngồi
+Mặt bạt thấp hơn mặt ghế cô gái ngồi, tiền cảnh thấy chân ghế, mép bạt và mặt đất, hàng chạm sát ghế cô gái và chân khách
+[MỐC THỜI GIAN: chiều tối trời còn sáng mờ cuối ngày không cần đèn, hoặc buổi tối trời tối hẳn đèn đường và đèn hàng quán sáng trưng chiếu rõ sạp hàng và mọi người]
+Một người phụ đứng ở mép bạt đổ thêm [SẢN PHẨM] từ túi nilon lớn xuống đống hàng trên bạt, toàn thân người phụ nằm trọn trong khung hình
+Cô gái người bán mặc [TRANG PHỤC], ngồi ghế nhựa thấp ngay trong đống hàng, hàng bao quanh hai bên và trước mặt chạm sát ghế, nhìn xuống hàng đang được đổ ra, chưa nhìn camera
+Ba khách ngồi xổm sát mép bạt phía lòng đường, hai khách ngồi xổm sát mép bạt phía mặt tiền, mỗi khách tay cầm sản phẩm lên xem đúng thao tác của sản phẩm, mặt khách rõ nét, khách gần hàng ngang khoảng cách cô gái
+Mặt bạt phủ kín sản phẩm liền mạch quanh cô gái và khách
+Trên mặt bạt chỉ có sản phẩm xếp sát nhau và tay người cầm sản phẩm lên xem
+Hàng trải thành lớp thấp liền mạch từ mép dưới tiền cảnh kéo tới sau lưng cô gái, mặt hàng cao ngang mắt cá chân người ngồi xổm, thấp hơn mặt ghế cô gái ngồi, mọi khoảng trống trên bạt đều có sản phẩm lấp kín, bề mặt hàng ở mọi điểm đều là sản phẩm
+Bốn góc khung hình đều là sản phẩm, tay khách, thân khách và mặt vỉa hè
+Hậu cảnh phía trên vai cô gái là mái hiên, bóng cây, đèn đường và ánh đèn hàng quán ở phía xa mờ thành vệt sáng loang màu, mặt tiền hàng quán nằm ngoài vùng nét
+Toàn bộ khung hình chỉ gồm cô gái, khách, hàng trên bạt và đường phố phía sau
+Ánh sáng rõ mặt người và rõ sản phẩm, màu sắc tự nhiên
+```
+
+**Bản 3 — hàng nặng cồng kềnh (máy nổ, thùng tôn, bao gạo, quạt cây):**
+```text
+Tạo mới hoàn toàn một ảnh dọc 9:16, STRICT ASPECT RATIO LOCK vertical portrait, phong cách ảnh điện thoại đời thường, khung hình đầu tiên của video
+Ảnh đính kèm thứ nhất là ảnh nhận diện cô gái người bán, giữ đúng gương mặt và nhận diện của cô
+Ảnh đính kèm thứ hai là ảnh sản phẩm thật, giữ đúng mẫu và màu sản phẩm
+Góc camera rộng từ trên cao vừa, nhìn thấy hết sạp hàng
+Toàn bộ dãy hàng nằm trọn trong khung hình, hai đầu dãy hàng nguyên vẹn trong khung
+Dãy hàng xếp dọc mép đường chợ, một phần trên vỉa hè lát gạch, một phần tràn mép lòng đường, sát mặt tiền hàng quán một bên, lối đi bộ còn trống dọc mặt tiền, lòng đường xe máy chạy qua được
+[SẢN PHẨM] xếp thành dãy một lớp trên mặt đất, mỗi chiếc một vị trí riêng sát nhau thành hàng dài, mặt hàng cao đúng chiều cao thật của sản phẩm
+Tiền cảnh thấy mép vỉa hè, mặt đất và chân dãy hàng, hàng chạm sát chân cô gái và chân khách
+[MỐC THỜI GIAN: chiều tối trời còn sáng mờ cuối ngày không cần đèn, hoặc buổi tối trời tối hẳn đèn đường và đèn hàng quán sáng trưng chiếu rõ sạp hàng và mọi người]
+Một người phụ bê thêm một chiếc [SẢN PHẨM] đặt vào cuối dãy hàng, toàn thân người phụ nằm trọn trong khung hình
+Cô gái người bán mặc [TRANG PHỤC], đứng cạnh bên dãy hàng, một tay vịn vào sản phẩm sát người, nhìn xuống dãy hàng, chưa nhìn camera
+Ba khách đứng sát dãy hàng phía lòng đường, hai khách đứng sát dãy hàng phía mặt tiền, mỗi khách tay chạm vào sản phẩm xem đúng thao tác của sản phẩm, mặt khách rõ nét, khách gần hàng ngang khoảng cách cô gái
+Mặt đất quanh dãy hàng phủ kín sản phẩm liền mạch quanh cô gái và khách
+Trên mặt đất chỉ có sản phẩm xếp sát nhau và tay người chạm vào sản phẩm xem
+Dãy hàng liền mạch từ mép dưới tiền cảnh kéo tới sau lưng cô gái, mọi khoảng giữa các chiếc đều sát nhau, bề mặt hàng ở mọi điểm đều là sản phẩm
+Bốn góc khung hình đều là sản phẩm, tay khách, thân khách và mặt vỉa hè
+Hậu cảnh phía trên vai cô gái là mái hiên, bóng cây, đèn đường và ánh đèn hàng quán ở phía xa mờ thành vệt sáng loang màu, mặt tiền hàng quán nằm ngoài vùng nét
+Toàn bộ khung hình chỉ gồm cô gái, khách, dãy hàng và đường phố phía sau
+Ánh sáng rõ mặt người và rõ sản phẩm, màu sắc tự nhiên
+```
+
+**Bản 4 — hàng dễ vỡ (bát đĩa sành sứ, ly thủy tinh, đồ gốm):**
+```text
+Tạo mới hoàn toàn một ảnh dọc 9:16, STRICT ASPECT RATIO LOCK vertical portrait, phong cách ảnh điện thoại đời thường, khung hình đầu tiên của video
+Ảnh đính kèm thứ nhất là ảnh nhận diện cô gái người bán, giữ đúng gương mặt và nhận diện của cô
+Ảnh đính kèm thứ hai là ảnh sản phẩm thật, giữ đúng mẫu và màu sản phẩm
+Góc camera rộng từ trên cao vừa, nhìn thấy hết sạp hàng
+Toàn bộ tấm bạt và hàng nằm trọn trong khung hình, mép bạt và mép hàng nguyên vẹn trong khung
+Tấm bạt chữ nhật dài trải sát mặt đất dọc mép đường chợ, một phần trên vỉa hè lát gạch, một phần tràn mép lòng đường, sát mặt tiền hàng quán một bên, lối đi bộ còn trống dọc mặt tiền, lòng đường xe máy chạy qua được
+[SẢN PHẨM] xếp thành từng chồng ngay ngắn trên bạt, mỗi chồng cùng mẫu xếp chồng lên nhau, các chồng xếp thành dãy phủ kín bạt, mặt hàng thấp đều cao ngang mắt cá chân người ngồi xổm, thấp hơn mặt ghế cô gái ngồi
+Mặt bạt thấp hơn mặt ghế cô gái ngồi, tiền cảnh thấy chân ghế, mép bạt và mặt đất, hàng chạm sát ghế cô gái và chân khách
+[MỐC THỜI GIAN: chiều tối trời còn sáng mờ cuối ngày không cần đèn, hoặc buổi tối trời tối hẳn đèn đường và đèn hàng quán sáng trưng chiếu rõ sạp hàng và mọi người]
+Một người phụ đứng ở mép bạt bê một chồng [SẢN PHẨM] bằng hai tay đặt xuống dãy hàng trên bạt, toàn thân người phụ nằm trọn trong khung hình
+Cô gái người bán mặc [TRANG PHỤC], ngồi ghế nhựa thấp ngay giữa dãy hàng, hàng bao quanh hai bên và trước mặt chạm sát ghế, nhìn xuống hàng, chưa nhìn camera
+Ba khách ngồi xổm sát mép bạt phía lòng đường, hai khách ngồi xổm sát mép bạt phía mặt tiền, mỗi khách cầm một chiếc sản phẩm lên ngắm soi kiểm tra miệng và đáy, mặt khách rõ nét, khách gần hàng ngang khoảng cách cô gái
+Mặt bạt phủ kín sản phẩm liền mạch quanh cô gái và khách
+Trên mặt bạt chỉ có sản phẩm xếp sát nhau và tay người cầm sản phẩm lên xem
+Hàng trải thành lớp thấp liền mạch từ mép dưới tiền cảnh kéo tới sau lưng cô gái, mặt hàng cao ngang mắt cá chân người ngồi xổm, thấp hơn mặt ghế cô gái ngồi, mọi khoảng giữa các chồng hàng đều có sản phẩm lấp kín, bề mặt hàng ở mọi điểm đều là sản phẩm
+Bốn góc khung hình đều là sản phẩm, tay khách, thân khách và mặt vỉa hè
+Hậu cảnh phía trên vai cô gái là mái hiên, bóng cây, đèn đường và ánh đèn hàng quán ở phía xa mờ thành vệt sáng loang màu, mặt tiền hàng quán nằm ngoài vùng nét
+Toàn bộ khung hình chỉ gồm cô gái, khách, hàng trên bạt và đường phố phía sau
+Ánh sáng rõ mặt người và rõ sản phẩm, màu sắc tự nhiên
+```
+
+**Bản 5 — hàng sắc nhọn (liềm, dao, kéo, cưa):**
+```text
+Tạo mới hoàn toàn một ảnh dọc 9:16, STRICT ASPECT RATIO LOCK vertical portrait, phong cách ảnh điện thoại đời thường, khung hình đầu tiên của video
+Ảnh đính kèm thứ nhất là ảnh nhận diện cô gái người bán, giữ đúng gương mặt và nhận diện của cô
+Ảnh đính kèm thứ hai là ảnh sản phẩm thật, giữ đúng mẫu và màu sản phẩm
+Góc camera rộng từ trên cao vừa, nhìn thấy hết sạp hàng
+Toàn bộ tấm bạt và hàng nằm trọn trong khung hình, mép bạt và mép hàng nguyên vẹn trong khung
+Tấm bạt chữ nhật dài trải sát mặt đất dọc mép đường chợ, một phần trên vỉa hè lát gạch, một phần tràn mép lòng đường, sát mặt tiền hàng quán một bên, lối đi bộ còn trống dọc mặt tiền, lòng đường xe máy chạy qua được
+[SẢN PHẨM] xếp thành dãy ngay ngắn cùng chiều trên bạt, mọi lưỡi quay về một phía trong dãy, cán quay ra phía khách cầm, mỗi chiếc một vị trí riêng sát nhau thành hàng dài phủ kín bạt, mặt hàng thấp đều cao ngang mắt cá chân người ngồi xổm, thấp hơn mặt ghế cô gái ngồi
+Mặt bạt thấp hơn mặt ghế cô gái ngồi, tiền cảnh thấy chân ghế, mép bạt và mặt đất, hàng chạm sát ghế cô gái và chân khách
+[MỐC THỜI GIAN: chiều tối trời còn sáng mờ cuối ngày không cần đèn, hoặc buổi tối trời tối hẳn đèn đường và đèn hàng quán sáng trưng chiếu rõ sạp hàng và mọi người]
+Một người phụ đứng ở mép bạt bê một bó [SẢN PHẨM] đã buộc cán bằng hai tay đặt xuống dãy hàng trên bạt, toàn thân người phụ nằm trọn trong khung hình
+Cô gái người bán mặc [TRANG PHỤC], ngồi ghế nhựa thấp cạnh bên dãy hàng, hàng chạm sát ghế, tay cầm cán một chiếc sản phẩm, nhìn xuống dãy hàng, chưa nhìn camera
+Ba khách ngồi xổm sát mép bạt phía lòng đường, hai khách ngồi xổm sát mép bạt phía mặt tiền, mỗi khách cầm cán một chiếc sản phẩm nhấc lên xem lưỡi, mặt khách rõ nét, khách gần hàng ngang khoảng cách cô gái
+Mặt bạt phủ kín sản phẩm liền mạch quanh cô gái và khách
+Trên mặt bạt chỉ có sản phẩm xếp sát nhau và tay người cầm cán sản phẩm lên xem
+Hàng trải thành lớp thấp liền mạch từ mép dưới tiền cảnh kéo tới sau lưng cô gái, mặt hàng cao ngang mắt cá chân người ngồi xổm, thấp hơn mặt ghế cô gái ngồi, mọi khoảng giữa các dãy hàng đều có sản phẩm lấp kín, bề mặt hàng ở mọi điểm đều là sản phẩm
 Bốn góc khung hình đều là sản phẩm, tay khách, thân khách và mặt vỉa hè
 Hậu cảnh phía trên vai cô gái là mái hiên, bóng cây, đèn đường và ánh đèn hàng quán ở phía xa mờ thành vệt sáng loang màu, mặt tiền hàng quán nằm ngoài vùng nét
 Toàn bộ khung hình chỉ gồm cô gái, khách, hàng trên bạt và đường phố phía sau
@@ -218,7 +311,7 @@ Toàn bộ khung hình chỉ gồm cô gái, khách, hàng trên bạt và đư�
 - **Cảnh 2 — Chứng minh tại sạp:** người dùng thật đúng đối tượng dùng sản phẩm thật ngay cạnh hàng, thao tác đúng công dụng suy từ bản chất sản phẩm, model ngồi hoặc đứng cạnh chỉ tay dẫn, xen cận tay thật chạm chất liệu và chi tiết sản phẩm, khách xung quanh xem và lựa tiếp, mỗi nhịp chứng minh đúng một lợi ích có căn cứ, voice 40–46 từ.
 - **Cảnh 3 — Quay lại góc rộng, tiến gần chốt:** quay lại góc rộng toàn sạp, người phụ đổ thêm hàng hoặc đóng gói hậu cảnh, khách vẫn lựa hai bên, model cầm sản phẩm hoặc chồng hàng; camera tiến gần lần hai, model cầm sản phẩm trước ngực cười nói chốt, tay chỉ xuống dưới khung, CTA giỏ hàng góc trái bên dưới, cười giữ 2–3 giây cuối, voice 40–46 từ. Sản phẩm nặng cầm không được thì model đứng cạnh bên hàng tay vịn sản phẩm chốt. Sản phẩm có size hoặc phân loại kích cỡ phải chọn thì voice đọc đúng một lần câu "Nhớ kiểm tra bảng size trước khi đặt để chọn đúng size." ở Cảnh 3 ngay trước CTA, tính vào giới hạn từ của cảnh.
 
-Chỉ dùng cho sản phẩm bày số lượng lớn tại sạp mặt đất được, khách lựa và sờ thử trực tiếp được, chứng minh công dụng ngay tại sạp được; sản phẩm dễ vỡ, cần giữ vệ sinh hoặc bày tại sạp mặt đất không hợp thì dùng option khác. Hàng, sản phẩm và model giữ nguyên mẫu và trang phục cả ba cảnh, neo cùng ảnh sản phẩm thật. Đám đông lựa hàng sôi động, mỗi khách một thao tác riêng. Voice không nói giá cụ thể, phần trăm giảm; khẳng định công dụng có căn cứ hoặc có cảnh chứng minh.
+Chỉ dùng cho sản phẩm bày số lượng lớn tại sạp mặt đất được, khách lựa và sờ thử trực tiếp được, chứng minh công dụng ngay tại sạp được; sản phẩm cần giữ vệ sinh hoặc bày tại sạp mặt đất không hợp thì dùng option khác, hàng dễ vỡ xếp chồng cẩn thận từng chồng vẫn dùng được. Hàng, sản phẩm và model giữ nguyên mẫu và trang phục cả ba cảnh, neo cùng ảnh sản phẩm thật. Đám đông lựa hàng sôi động, mỗi khách một thao tác riêng. Voice không nói giá cụ thể, phần trăm giảm; khẳng định công dụng có căn cứ hoặc có cảnh chứng minh.
 
 **Hai mốc thời gian (Dao thêm 18/12/2026):** chọn option Đổ Hàng Ra Vỉa Hè Bán mà chưa nói rõ mốc thời gian thì hỏi thêm đúng một câu: chiều tối hay buổi tối. **Chiều tối:** trời còn sáng mờ cuối ngày, không cần đèn, ánh sáng tự nhiên còn đủ nhìn rõ hàng và model. **Buổi tối:** trời đã tối hẳn, đèn đường và đèn hàng quán sáng trưng chiếu rõ hàng, model và khách lựa hàng.
 
