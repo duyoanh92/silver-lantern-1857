@@ -12,15 +12,18 @@ Option ngang cấp với Tự Động Đổ Hàng, Có Người Đổ Hàng và 
 
 **Bố trí sản phẩm ban đầu theo bản chất:** hàng mềm gấp được gấp thành từng chồng vuông vức phân loại theo màu, các chồng xếp thành dãy dài dọc bạt, mặt hàng thấp đều, vùng khách đã bới hàng xòe thành đống mềm thấp quanh chỗ khách ngồi, chồng hàng để trên đùi model lúc chốt khi sản phẩm nhẹ cầm được. Hàng cứng nhẹ bới lựa được chất thành đống thấp phủ kín bạt, nhiều màu lẫn nhau, sản phẩm nằm đủ hướng tự nhiên như hàng vừa đổ ra, khách bới tìm màu và size. Hàng dễ vỡ như bát đĩa sành sứ, ly thủy tinh, đồ gốm xếp thành từng chồng ngay ngắn trên bạt, mỗi chồng cùng mẫu xếp chồng lên nhau, các chồng xếp thành dãy phủ kín bạt, người phụ bê từng chồng bằng hai tay đặt xuống bạt, khách cầm từng chiếc lên ngắm soi kiểm tra miệng và đáy. Hàng sắc nhọn như liềm, dao, kéo, cưa xếp thành dãy ngay ngắn cùng chiều trên bạt, mọi lưỡi quay về một phía trong dãy, cán quay ra phía khách cầm, mỗi chiếc một vị trí riêng sát nhau thành hàng, người phụ bê từng bó đã buộc cán đặt xuống dãy, khách cầm cán nhấc từng chiếc lên xem lưỡi. Đồ điện, cơ khí, điện tử và sản phẩm to như điện thoại, loa, màn hình, máy in, máy cơ khí xếp thành dãy ngay ngắn trên bạt, mỗi chiếc một vị trí riêng cùng chiều mặt trước quay phía khách, máy to xếp một lớp, máy nhỏ còn hộp xếp chồng hộp ngay ngắn thành dãy, người phụ bê từng chiếc hoặc từng hộp bằng hai tay đặt xuống dãy, khách cầm từng chiếc lên xem cổng cắm, nút bấm và mặt trước. Phụ kiện điện nhỏ bền như cục sạc, dây sạc, USB thuộc hàng cứng nhẹ đổ đống thấp được. Hàng nặng cồng kềnh xếp dãy một lớp trên mặt đất, mỗi chiếc một vị trí riêng, model đứng hoặc ngồi cạnh bên dãy hàng. Màu sắc theo hàng thật, nhiều màu cùng lúc; sản phẩm chỉ có một màu thì hàng một màu. Hàng phủ kín bạt chạm sát ghế model và chân khách, số lượng lớn tự làm bằng chứng rẻ và đông người mua. Thêm hàng bằng cách đúng bản chất hàng: túi nilon lớn đổ xuống với hàng nhẹ bền, bê thêm từng chiếc với hàng nặng, tung từng chiếc lên đống với hàng mềm nhẹ, bê từng chồng hai tay đặt xuống với hàng dễ vỡ, bê từng bó buộc cán đặt xuống với hàng sắc nhọn, bê từng chiếc hoặc từng hộp hai tay đặt xuống với đồ điện cơ khí điện tử và sản phẩm to.
 
-**Khách xem hàng:** khách đúng đối tượng sản phẩm ngồi xổm sát hai bên bạt cùng mặt đất với hàng, tay cầm sản phẩm lên xem đúng thao tác của sản phẩm, mặt khách rõ nét, khách gần hàng ngang khoảng cách model, lựa liên tục cả ba cảnh, không nhìn camera. Người phụ đổ thêm hàng đầu và cuối video, đóng gói cho khách hậu cảnh, có thể kiêm người dùng thử.
+**Khách xem hàng:** số lượng khách xem hàng ngẫu nhiên từ sáu tới chín người mỗi lần tạo, gồm cả nam và nữ, chia hai bên bạt; khách đúng đối tượng sản phẩm ngồi xổm sát hai bên bạt cùng mặt đất với hàng, tay cầm sản phẩm lên xem đúng thao tác của sản phẩm, mọi khách sắc nét rõ mặt rõ thân cùng một độ nét như model, khách ở mép trái và mép phải khung hình rõ nét như khách ở giữa khung, khách gần hàng ngang khoảng cách model, lựa liên tục cả ba cảnh, không nhìn camera. Người phụ đổ thêm hàng đầu và cuối video, đóng gói cho khách hậu cảnh, có thể kiêm người dùng thử.
 
 **Khóa kín khung, mô tả khẳng định thay câu cấm giá (Dao chốt 21/12/2026):** ghi nguyên văn các dòng sau vào prompt ảnh và prompt video của option này:
+
+**Toàn khung sắc nét như hiện thực (Dao chốt 24/12/2026):** prompt ảnh và prompt video của option này mô tả toàn bộ khung hình từ tiền cảnh tới hậu cảnh sắc nét rõ ràng như hiện thực nhìn bằng mắt thật: model, khách, hàng, bạt, vỉa hè, lòng đường, mái hiên, bóng cây, đèn đường, mặt tiền hàng quán và đường phố phía xa đều rõ hình rõ nét, ánh đèn là điểm sáng rõ nét, mọi người trong khung hình kể cả khách ở mép trái và mép phải, người phụ và người đi lại phía sau đều rõ mặt rõ thân cùng một độ nét như model ở giữa khung. Dòng hậu cảnh trong khóa kín khung và sáu bản prompt mẫu dưới đây là dòng nguyên văn giữ độ nét toàn khung, ghi nguyên văn vào mọi prompt của option này.
 ```text
 Mặt bạt phủ kín sản phẩm liền mạch quanh model và khách
 Trên mặt bạt chỉ có sản phẩm xếp sát nhau và tay người cầm sản phẩm lên xem
 Hàng trải thành lớp thấp liền mạch từ mép dưới tiền cảnh kéo tới sau lưng model, mặt hàng cao ngang mắt cá chân người ngồi xổm, thấp hơn mặt ghế model ngồi, mọi khoảng giữa các chồng và dãy hàng đều có sản phẩm lấp kín, bề mặt hàng ở mọi điểm đều là sản phẩm
 Bốn góc khung hình đều là sản phẩm, tay khách, thân khách và mặt vỉa hè
-Hậu cảnh phía trên vai model là mái hiên, bóng cây, đèn đường và ánh đèn hàng quán ở phía xa mờ thành vệt sáng loang màu, mặt tiền hàng quán nằm ngoài vùng nét
+Hậu cảnh phía trên vai model là mái hiên, bóng cây, đèn đường và mặt tiền hàng quán, toàn bộ khung hình từ tiền cảnh tới hậu cảnh sắc nét rõ ràng như hiện thực nhìn bằng mắt thật, mặt tiền, mái hiên, cây, đèn đường và đường phố phía xa đều rõ hình rõ nét như hàng và người ở tiền cảnh
+Mọi người trong khung hình, model, khách hai bên, người phụ và người đi lại phía sau, đều sắc nét rõ mặt rõ thân cùng một độ nét như hiện thực, người ở mép trái và mép phải khung hình rõ nét như người ở giữa khung
 Model cao khoảng một mét sáu ngồi ghế nhựa thấp, đầu thấp hơn vai người đứng, khách ngồi xổm đầu ngang ngực model, sản phẩm đúng kích thước thật, chiếc cầm trên tay to bằng chiếc trên bạt
 Toàn bộ khung hình chỉ gồm model, khách, hàng trên bạt và đường phố phía sau
 ```
@@ -43,12 +46,12 @@ Mặt bạt thấp hơn mặt ghế cô gái ngồi, tiền cảnh thấy chân 
 Một người phụ đứng ở đầu dãy hàng đổ thêm [SẢN PHẨM] từ túi nilon lớn xuống dãy hàng trên bạt, toàn thân người phụ nằm trọn trong khung hình
 Cô gái người bán mặc [TRANG PHỤC], ngồi ghế nhựa thấp ở đầu dãy hàng, hàng bao quanh hai bên và trước mặt chạm sát ghế, nhìn xuống hàng đang được đổ ra, chưa nhìn camera
 Cô gái cao khoảng một mét sáu ngồi trên ghế nhựa thấp cao khoảng hai mươi lăm phân, đầu cô thấp hơn vai người phụ đang đứng bên cạnh, khách ngồi xổm quanh bạt đầu ngang ngực cô, mọi người là người thật cùng kích thước trong một cảnh chợ thật, sản phẩm nằm trên bạt đúng kích thước thật của nó, chiếc khách cầm trên tay to bằng chiếc nằm trên bạt ngay cạnh
-Ba khách ngồi xổm dọc mép bạt phía lòng đường, hai khách ngồi xổm dọc mép bạt phía mặt tiền, mỗi khách tay lật một chồng hàng, cầm sản phẩm lên xem, mặt khách rõ nét, khách gần hàng ngang khoảng cách cô gái
+Từ sáu tới chín khách xem hàng gồm cả nam và nữ, số lượng ngẫu nhiên trong khoảng này mỗi lần tạo, chia ngồi hai bên bạt phía lòng đường và phía mặt tiền, khách ngồi xổm dọc mép bạt, mỗi khách tay lật một chồng hàng, cầm sản phẩm lên xem, mọi khách sắc nét rõ mặt rõ thân cùng một độ nét như cô gái, khách ở mép trái và mép phải khung hình rõ nét như khách ở giữa khung, khách gần hàng ngang khoảng cách cô gái
 Mặt bạt phủ kín sản phẩm liền mạch quanh cô gái và khách
 Trên mặt bạt chỉ có sản phẩm xếp sát nhau và tay người cầm sản phẩm lên xem
 Hàng trải thành lớp thấp liền mạch từ mép dưới tiền cảnh kéo tới sau lưng cô gái, mặt hàng cao ngang mắt cá chân người ngồi xổm, thấp hơn mặt ghế cô gái ngồi, mọi khoảng giữa các chồng hàng đều có sản phẩm lấp kín, bề mặt hàng ở mọi điểm đều là sản phẩm
 Bốn góc khung hình đều là sản phẩm, tay khách, thân khách và mặt vỉa hè
-Hậu cảnh phía trên vai cô gái là mái hiên, bóng cây, đèn đường và ánh đèn hàng quán ở phía xa mờ thành vệt sáng loang màu, mặt tiền hàng quán nằm ngoài vùng nét
+Hậu cảnh phía trên vai cô gái là mái hiên, bóng cây, đèn đường và mặt tiền hàng quán, toàn bộ khung hình từ tiền cảnh tới hậu cảnh sắc nét rõ ràng như hiện thực nhìn bằng mắt thật, mặt tiền, mái hiên, cây, đèn đường và đường phố phía xa đều rõ hình rõ nét như hàng và người ở tiền cảnh
 Toàn bộ khung hình chỉ gồm cô gái, khách, hàng trên bạt và đường phố phía sau
 Ánh sáng rõ mặt người và rõ sản phẩm, màu sắc tự nhiên
 ```
@@ -67,12 +70,12 @@ Mặt bạt thấp hơn mặt ghế cô gái ngồi, tiền cảnh thấy chân 
 Một người phụ đứng ở mép bạt đổ thêm [SẢN PHẨM] từ túi nilon lớn xuống đống hàng trên bạt, toàn thân người phụ nằm trọn trong khung hình
 Cô gái người bán mặc [TRANG PHỤC], ngồi ghế nhựa thấp ngay trong đống hàng, hàng bao quanh hai bên và trước mặt chạm sát ghế, nhìn xuống hàng đang được đổ ra, chưa nhìn camera
 Cô gái cao khoảng một mét sáu ngồi trên ghế nhựa thấp cao khoảng hai mươi lăm phân, đầu cô thấp hơn vai người phụ đang đứng bên cạnh, khách ngồi xổm quanh bạt đầu ngang ngực cô, mọi người là người thật cùng kích thước trong một cảnh chợ thật, sản phẩm nằm trên bạt đúng kích thước thật của nó, chiếc khách cầm trên tay to bằng chiếc nằm trên bạt ngay cạnh
-Ba khách ngồi xổm sát mép bạt phía lòng đường, hai khách ngồi xổm sát mép bạt phía mặt tiền, mỗi khách tay cầm sản phẩm lên xem đúng thao tác của sản phẩm, mặt khách rõ nét, khách gần hàng ngang khoảng cách cô gái
+Từ sáu tới chín khách xem hàng gồm cả nam và nữ, số lượng ngẫu nhiên trong khoảng này mỗi lần tạo, chia ngồi hai bên bạt phía lòng đường và phía mặt tiền, khách ngồi xổm sát mép bạt, mỗi khách tay cầm sản phẩm lên xem đúng thao tác của sản phẩm, mọi khách sắc nét rõ mặt rõ thân cùng một độ nét như cô gái, khách ở mép trái và mép phải khung hình rõ nét như khách ở giữa khung, khách gần hàng ngang khoảng cách cô gái
 Mặt bạt phủ kín sản phẩm liền mạch quanh cô gái và khách
 Trên mặt bạt chỉ có sản phẩm xếp sát nhau và tay người cầm sản phẩm lên xem
 Hàng trải thành lớp thấp liền mạch từ mép dưới tiền cảnh kéo tới sau lưng cô gái, mặt hàng cao ngang mắt cá chân người ngồi xổm, thấp hơn mặt ghế cô gái ngồi, mọi khoảng trống trên bạt đều có sản phẩm lấp kín, bề mặt hàng ở mọi điểm đều là sản phẩm
 Bốn góc khung hình đều là sản phẩm, tay khách, thân khách và mặt vỉa hè
-Hậu cảnh phía trên vai cô gái là mái hiên, bóng cây, đèn đường và ánh đèn hàng quán ở phía xa mờ thành vệt sáng loang màu, mặt tiền hàng quán nằm ngoài vùng nét
+Hậu cảnh phía trên vai cô gái là mái hiên, bóng cây, đèn đường và mặt tiền hàng quán, toàn bộ khung hình từ tiền cảnh tới hậu cảnh sắc nét rõ ràng như hiện thực nhìn bằng mắt thật, mặt tiền, mái hiên, cây, đèn đường và đường phố phía xa đều rõ hình rõ nét như hàng và người ở tiền cảnh
 Toàn bộ khung hình chỉ gồm cô gái, khách, hàng trên bạt và đường phố phía sau
 Ánh sáng rõ mặt người và rõ sản phẩm, màu sắc tự nhiên
 ```
@@ -91,12 +94,12 @@ Tiền cảnh thấy mép vỉa hè, mặt đất và chân dãy hàng, hàng ch
 Một người phụ bê thêm một chiếc [SẢN PHẨM] đặt vào cuối dãy hàng, toàn thân người phụ nằm trọn trong khung hình
 Cô gái người bán mặc [TRANG PHỤC], đứng cạnh bên dãy hàng, một tay vịn vào sản phẩm sát người, nhìn xuống dãy hàng, chưa nhìn camera
 Cô gái cao khoảng một mét sáu ngồi trên ghế nhựa thấp cao khoảng hai mươi lăm phân, đầu cô thấp hơn vai người phụ đang đứng bên cạnh, khách ngồi xổm quanh bạt đầu ngang ngực cô, mọi người là người thật cùng kích thước trong một cảnh chợ thật, sản phẩm nằm trên bạt đúng kích thước thật của nó, chiếc khách cầm trên tay to bằng chiếc nằm trên bạt ngay cạnh
-Ba khách đứng sát dãy hàng phía lòng đường, hai khách đứng sát dãy hàng phía mặt tiền, mỗi khách tay chạm vào sản phẩm xem đúng thao tác của sản phẩm, mặt khách rõ nét, khách gần hàng ngang khoảng cách cô gái
+Từ sáu tới chín khách xem hàng gồm cả nam và nữ, số lượng ngẫu nhiên trong khoảng này mỗi lần tạo, chia ngồi hai bên bạt phía lòng đường và phía mặt tiền, khách đứng sát dãy hàng, mỗi khách tay chạm vào sản phẩm xem đúng thao tác của sản phẩm, mọi khách sắc nét rõ mặt rõ thân cùng một độ nét như cô gái, khách ở mép trái và mép phải khung hình rõ nét như khách ở giữa khung, khách gần hàng ngang khoảng cách cô gái
 Mặt đất quanh dãy hàng phủ kín sản phẩm liền mạch quanh cô gái và khách
 Trên mặt đất chỉ có sản phẩm xếp sát nhau và tay người chạm vào sản phẩm xem
 Dãy hàng liền mạch từ mép dưới tiền cảnh kéo tới sau lưng cô gái, mọi khoảng giữa các chiếc đều sát nhau, bề mặt hàng ở mọi điểm đều là sản phẩm
 Bốn góc khung hình đều là sản phẩm, tay khách, thân khách và mặt vỉa hè
-Hậu cảnh phía trên vai cô gái là mái hiên, bóng cây, đèn đường và ánh đèn hàng quán ở phía xa mờ thành vệt sáng loang màu, mặt tiền hàng quán nằm ngoài vùng nét
+Hậu cảnh phía trên vai cô gái là mái hiên, bóng cây, đèn đường và mặt tiền hàng quán, toàn bộ khung hình từ tiền cảnh tới hậu cảnh sắc nét rõ ràng như hiện thực nhìn bằng mắt thật, mặt tiền, mái hiên, cây, đèn đường và đường phố phía xa đều rõ hình rõ nét như hàng và người ở tiền cảnh
 Toàn bộ khung hình chỉ gồm cô gái, khách, dãy hàng và đường phố phía sau
 Ánh sáng rõ mặt người và rõ sản phẩm, màu sắc tự nhiên
 ```
@@ -115,12 +118,12 @@ Mặt bạt thấp hơn mặt ghế cô gái ngồi, tiền cảnh thấy chân 
 Một người phụ đứng ở mép bạt bê một chồng [SẢN PHẨM] bằng hai tay đặt xuống dãy hàng trên bạt, toàn thân người phụ nằm trọn trong khung hình
 Cô gái người bán mặc [TRANG PHỤC], ngồi ghế nhựa thấp cạnh bên ngoài dãy hàng, hàng chạm sát ghế một phía, thân cô ở ngoài vùng hàng dễ vỡ, nhìn xuống dãy hàng, chưa nhìn camera
 Cô gái cao khoảng một mét sáu ngồi trên ghế nhựa thấp cao khoảng hai mươi lăm phân, đầu cô thấp hơn vai người phụ đang đứng bên cạnh, khách ngồi xổm quanh bạt đầu ngang ngực cô, mọi người là người thật cùng kích thước trong một cảnh chợ thật, sản phẩm nằm trên bạt đúng kích thước thật của nó, chiếc khách cầm trên tay to bằng chiếc nằm trên bạt ngay cạnh
-Ba khách ngồi xổm sát mép bạt phía lòng đường, hai khách ngồi xổm sát mép bạt phía mặt tiền, mỗi khách cầm một chiếc sản phẩm lên ngắm soi kiểm tra miệng và đáy, mặt khách rõ nét, khách gần hàng ngang khoảng cách cô gái
+Từ sáu tới chín khách xem hàng gồm cả nam và nữ, số lượng ngẫu nhiên trong khoảng này mỗi lần tạo, chia ngồi hai bên bạt phía lòng đường và phía mặt tiền, khách ngồi xổm sát mép bạt, mỗi khách cầm một chiếc sản phẩm lên ngắm soi kiểm tra miệng và đáy, mọi khách sắc nét rõ mặt rõ thân cùng một độ nét như cô gái, khách ở mép trái và mép phải khung hình rõ nét như khách ở giữa khung, khách gần hàng ngang khoảng cách cô gái
 Mặt bạt phủ kín sản phẩm liền mạch quanh cô gái và khách
 Trên mặt bạt chỉ có sản phẩm xếp sát nhau và tay người cầm sản phẩm lên xem
 Hàng trải thành lớp thấp liền mạch từ mép dưới tiền cảnh kéo tới sau lưng cô gái, mặt hàng cao ngang mắt cá chân người ngồi xổm, thấp hơn mặt ghế cô gái ngồi, mọi khoảng giữa các chồng hàng đều có sản phẩm lấp kín, bề mặt hàng ở mọi điểm đều là sản phẩm
 Bốn góc khung hình đều là sản phẩm, tay khách, thân khách và mặt vỉa hè
-Hậu cảnh phía trên vai cô gái là mái hiên, bóng cây, đèn đường và ánh đèn hàng quán ở phía xa mờ thành vệt sáng loang màu, mặt tiền hàng quán nằm ngoài vùng nét
+Hậu cảnh phía trên vai cô gái là mái hiên, bóng cây, đèn đường và mặt tiền hàng quán, toàn bộ khung hình từ tiền cảnh tới hậu cảnh sắc nét rõ ràng như hiện thực nhìn bằng mắt thật, mặt tiền, mái hiên, cây, đèn đường và đường phố phía xa đều rõ hình rõ nét như hàng và người ở tiền cảnh
 Toàn bộ khung hình chỉ gồm cô gái, khách, hàng trên bạt và đường phố phía sau
 Ánh sáng rõ mặt người và rõ sản phẩm, màu sắc tự nhiên
 ```
@@ -139,12 +142,12 @@ Mặt bạt thấp hơn mặt ghế cô gái ngồi, tiền cảnh thấy chân 
 Một người phụ đứng ở mép bạt bê một bó [SẢN PHẨM] đã buộc cán bằng hai tay đặt xuống dãy hàng trên bạt, toàn thân người phụ nằm trọn trong khung hình
 Cô gái người bán mặc [TRANG PHỤC], ngồi ghế nhựa thấp cạnh bên dãy hàng, hàng chạm sát ghế, tay cầm cán một chiếc sản phẩm, nhìn xuống dãy hàng, chưa nhìn camera
 Cô gái cao khoảng một mét sáu ngồi trên ghế nhựa thấp cao khoảng hai mươi lăm phân, đầu cô thấp hơn vai người phụ đang đứng bên cạnh, khách ngồi xổm quanh bạt đầu ngang ngực cô, mọi người là người thật cùng kích thước trong một cảnh chợ thật, sản phẩm nằm trên bạt đúng kích thước thật của nó, chiếc khách cầm trên tay to bằng chiếc nằm trên bạt ngay cạnh
-Ba khách ngồi xổm sát mép bạt phía lòng đường, hai khách ngồi xổm sát mép bạt phía mặt tiền, mỗi khách cầm cán một chiếc sản phẩm nhấc lên xem lưỡi, mặt khách rõ nét, khách gần hàng ngang khoảng cách cô gái
+Từ sáu tới chín khách xem hàng gồm cả nam và nữ, số lượng ngẫu nhiên trong khoảng này mỗi lần tạo, chia ngồi hai bên bạt phía lòng đường và phía mặt tiền, khách ngồi xổm sát mép bạt, mỗi khách cầm cán một chiếc sản phẩm nhấc lên xem lưỡi, mọi khách sắc nét rõ mặt rõ thân cùng một độ nét như cô gái, khách ở mép trái và mép phải khung hình rõ nét như khách ở giữa khung, khách gần hàng ngang khoảng cách cô gái
 Mặt bạt phủ kín sản phẩm liền mạch quanh cô gái và khách
 Trên mặt bạt chỉ có sản phẩm xếp sát nhau và tay người cầm cán sản phẩm lên xem
 Hàng trải thành lớp thấp liền mạch từ mép dưới tiền cảnh kéo tới sau lưng cô gái, mặt hàng cao ngang mắt cá chân người ngồi xổm, thấp hơn mặt ghế cô gái ngồi, mọi khoảng giữa các dãy hàng đều có sản phẩm lấp kín, bề mặt hàng ở mọi điểm đều là sản phẩm
 Bốn góc khung hình đều là sản phẩm, tay khách, thân khách và mặt vỉa hè
-Hậu cảnh phía trên vai cô gái là mái hiên, bóng cây, đèn đường và ánh đèn hàng quán ở phía xa mờ thành vệt sáng loang màu, mặt tiền hàng quán nằm ngoài vùng nét
+Hậu cảnh phía trên vai cô gái là mái hiên, bóng cây, đèn đường và mặt tiền hàng quán, toàn bộ khung hình từ tiền cảnh tới hậu cảnh sắc nét rõ ràng như hiện thực nhìn bằng mắt thật, mặt tiền, mái hiên, cây, đèn đường và đường phố phía xa đều rõ hình rõ nét như hàng và người ở tiền cảnh
 Toàn bộ khung hình chỉ gồm cô gái, khách, hàng trên bạt và đường phố phía sau
 Ánh sáng rõ mặt người và rõ sản phẩm, màu sắc tự nhiên
 ```
@@ -163,12 +166,12 @@ Mặt bạt thấp hơn mặt ghế cô gái ngồi, tiền cảnh thấy chân 
 Một người phụ đứng ở mép bạt bê một chiếc [SẢN PHẨM] bằng hai tay đặt xuống dãy hàng trên bạt, toàn thân người phụ nằm trọn trong khung hình
 Cô gái người bán mặc [TRANG PHỤC], ngồi ghế nhựa thấp cạnh bên dãy hàng, hàng chạm sát ghế, tay cầm một chiếc sản phẩm, nhìn xuống dãy hàng, chưa nhìn camera
 Cô gái cao khoảng một mét sáu ngồi trên ghế nhựa thấp cao khoảng hai mươi lăm phân, đầu cô thấp hơn vai người phụ đang đứng bên cạnh, khách ngồi xổm quanh bạt đầu ngang ngực cô, mọi người là người thật cùng kích thước trong một cảnh chợ thật, sản phẩm nằm trên bạt đúng kích thước thật của nó, chiếc khách cầm trên tay to bằng chiếc nằm trên bạt ngay cạnh
-Ba khách ngồi xổm sát mép bạt phía lòng đường, hai khách ngồi xổm sát mép bạt phía mặt tiền, mỗi khách cầm một chiếc sản phẩm lên xem cổng cắm, nút bấm và mặt trước, mặt khách rõ nét, khách gần hàng ngang khoảng cách cô gái
+Từ sáu tới chín khách xem hàng gồm cả nam và nữ, số lượng ngẫu nhiên trong khoảng này mỗi lần tạo, chia ngồi hai bên bạt phía lòng đường và phía mặt tiền, khách ngồi xổm sát mép bạt, mỗi khách cầm một chiếc sản phẩm lên xem cổng cắm, nút bấm và mặt trước, mọi khách sắc nét rõ mặt rõ thân cùng một độ nét như cô gái, khách ở mép trái và mép phải khung hình rõ nét như khách ở giữa khung, khách gần hàng ngang khoảng cách cô gái
 Mặt bạt phủ kín sản phẩm liền mạch quanh cô gái và khách
 Trên mặt bạt chỉ có sản phẩm xếp sát nhau và tay người cầm sản phẩm lên xem
 Hàng trải thành lớp thấp liền mạch từ mép dưới tiền cảnh kéo tới sau lưng cô gái, mặt hàng cao đúng chiều cao thật của sản phẩm, thấp hơn mặt ghế cô gái ngồi, mọi khoảng giữa các dãy hàng đều có sản phẩm lấp kín, bề mặt hàng ở mọi điểm đều là sản phẩm
 Bốn góc khung hình đều là sản phẩm, tay khách, thân khách và mặt vỉa hè
-Hậu cảnh phía trên vai cô gái là mái hiên, bóng cây, đèn đường và ánh đèn hàng quán ở phía xa mờ thành vệt sáng loang màu, mặt tiền hàng quán nằm ngoài vùng nét
+Hậu cảnh phía trên vai cô gái là mái hiên, bóng cây, đèn đường và mặt tiền hàng quán, toàn bộ khung hình từ tiền cảnh tới hậu cảnh sắc nét rõ ràng như hiện thực nhìn bằng mắt thật, mặt tiền, mái hiên, cây, đèn đường và đường phố phía xa đều rõ hình rõ nét như hàng và người ở tiền cảnh
 Toàn bộ khung hình chỉ gồm cô gái, khách, hàng trên bạt và đường phố phía sau
 Ánh sáng rõ mặt người và rõ sản phẩm, màu sắc tự nhiên
 ```
