@@ -100,7 +100,7 @@ Option ngang cấp với ba option còn lại: model ở nguyên sạp hàng m�
 
 Chọn option này mà chưa nói rõ mốc thời gian thì hỏi thêm đúng một câu: chiều tối hay buổi tối. Chỉ hai mốc này: **chiều tối** trời còn sáng mờ cuối ngày, không cần đèn, ánh sáng tự nhiên còn đủ nhìn rõ hàng và model; **buổi tối** trời đã tối hẳn, đèn đường và đèn hàng quán sáng trưng chiếu rõ hàng, model và khách lựa hàng.
 
-Toàn bộ chi tiết — suy luận bố trí từ bản chất sản phẩm (7 câu thuộc tính → cách xếp, cách thêm hàng, vị trí model, thao tác khách), xây sạp, khách xem hàng, khóa kín khung nguyên văn, ba cảnh, điều kiện dùng option và sáu bản prompt ảnh khung đầu mẫu nguyên văn — ở [chatbot-xa-do-via-he.md](chatbot-xa-do-via-he.md). **Khi chọn option này, bắt buộc đọc file đó trước khi viết prompt**; nhịp Cảnh 1 và giới hạn voice 40–46 từ của Cảnh 2–3 trong file đó thắng nhịp và giới hạn chung ở trên.
+Toàn bộ chi tiết — suy luận bố trí từ bản chất sản phẩm (7 câu thuộc tính → cách xếp, cách thêm hàng, vị trí model, thao tác khách), xây sạp, khách xem hàng, khóa kín khung nguyên văn, ba cảnh, điều kiện dùng option và sáu bản prompt ảnh khung đầu mẫu nguyên văn — ở [chatbot-xa-do-via-he.md](chatbot-xa-do-via-he.md). **Khi chọn option này, bắt buộc đọc file đó trước khi viết prompt**; nhịp Cảnh 1 và giới hạn voice 40–46 từ của cả ba cảnh trong file đó thắng nhịp và giới hạn chung ở trên.
 
 ## Option Đổ Hàng Ra Chợ (Dao thêm 23/12/2026, copy từ Đổ Hàng Ra Vỉa Hè Bán, tham khảo video giày boot rằn ri chợ)
 
